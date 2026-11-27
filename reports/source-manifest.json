@@ -1,0 +1,21 @@
+{
+  "go_version": "1.27.4",
+  "rules_version": "v1.2.3",
+  "arena_reviewed_revision": "0d5202c123a810c7cecabdbd9074659548b7865a",
+  "sha256": {
+    "cmd/arena/main.go": "bbd4c93441cb3f9c4b35526c004edabda26745578973c2b969212183d5d0012b",
+    "cmd/snake/main.go": "e061319ba538de2822343f43afafda53ef154acebfebbb0a8916cf8f0544ae29",
+    "go.mod": "6a2b388eda8394743cf1e457b47779477e0c9d97ece6313e628660cc5e725196",
+    "go.sum": "156dcf585047ca88af837022e0d5fd7a2e2bbd255744c9ae1a6a14cb7b17c5a5",
+    "internal/bot/baseline.go": "2557cd3734131d9feb95fc0b20a435c88f25023dc849dfb74dc6b9324fc3d2da",
+    "internal/bot/eval.go": "bf802160341b1d09d78de80f2c410ba2c542d8661251c3f13cb453c632ae7733",
+    "internal/bot/search.go": "8a59fcfca1054d659c29e58d0fbb930d601a62593d910b4be02b906d55e5a92c",
+    "internal/bot/search_test.go": "d288adc3da09cb6ba231cfc70ae4f6e7d64dbe5bc9ac0a349fd0e573635b82bf",
+    "internal/game/game.go": "490db5b3ae0e51e52644b34f7fab9c5f508b326d44846d50e9f4d78fe00bd846",
+    "internal/game/game_test.go": "30219933ebe200dc7d9d20ac573dd959fa520438ab075eba7a21aa158af3efbd",
+    "internal/match/match.go": "db8de7f8bede3cf3a07b8a6c2ffe1beb8a23e1ba137cd55903feca4635c79ec2",
+    "internal/match/match_test.go": "9d43efa786798f00d0197cf3aaaff8a2730592f36637696af0618b3ba98ab29b",
+    "internal/server/server.go": "65b234a2da07f2f6ee2b6b68d6e7b1b32cb1b972b8212c5d9b13aac9e2cd54bb",
+    "internal/server/server_test.go": "2ef10d5cbf17133b9b89af77d0e306ed5d04cfb813f1afa99228a87517be85fa"
+  }
+}

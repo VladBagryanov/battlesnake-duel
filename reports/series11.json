@@ -1,0 +1,672 @@
+{
+  "engine": "BattlesnakeOfficial/rules v1.2.3",
+  "go": "go1.27.4",
+  "platform": "darwin/arm64",
+  "node_budget": 3000,
+  "max_depth": 12,
+  "wall_time": false,
+  "weights": {
+    "space": 2,
+    "territory": 3,
+    "length": 18,
+    "food": 5,
+    "mobility": 12,
+    "trap": 90
+  },
+  "seed_start": 50001,
+  "seed_count": 6,
+  "max_turns": 500,
+  "series_games": 11,
+  "summary": {
+    "baseline": {
+      "games": 11,
+      "wins": 10,
+      "losses": 1,
+      "draws": 0,
+      "timeouts": 0,
+      "max_move_ms": 9.422
+    },
+    "greedy": {
+      "games": 11,
+      "wins": 11,
+      "losses": 0,
+      "draws": 0,
+      "timeouts": 0,
+      "max_move_ms": 9.218
+    },
+    "random": {
+      "games": 11,
+      "wins": 11,
+      "losses": 0,
+      "draws": 0,
+      "timeouts": 0,
+      "max_move_ms": 9.037
+    },
+    "space": {
+      "games": 11,
+      "wins": 11,
+      "losses": 0,
+      "draws": 0,
+      "timeouts": 0,
+      "max_move_ms": 8.959
+    }
+  },
+  "results": [
+    {
+      "seed": 50001,
+      "swap": false,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 9,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.905,
+      "timeouts": 0,
+      "nodes": 27000
+    },
+    {
+      "seed": 50001,
+      "swap": true,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 5,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.711,
+      "timeouts": 0,
+      "nodes": 15000
+    },
+    {
+      "seed": 50002,
+      "swap": false,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 40,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.751,
+      "timeouts": 0,
+      "nodes": 120000
+    },
+    {
+      "seed": 50002,
+      "swap": true,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 38,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 9.037,
+      "timeouts": 0,
+      "nodes": 105090
+    },
+    {
+      "seed": 50003,
+      "swap": false,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 22,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.715,
+      "timeouts": 0,
+      "nodes": 66000
+    },
+    {
+      "seed": 50003,
+      "swap": true,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 123,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 8.247,
+      "timeouts": 0,
+      "nodes": 363038
+    },
+    {
+      "seed": 50004,
+      "swap": false,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 14,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.383,
+      "timeouts": 0,
+      "nodes": 42000
+    },
+    {
+      "seed": 50004,
+      "swap": true,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 12,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.367,
+      "timeouts": 0,
+      "nodes": 36000
+    },
+    {
+      "seed": 50005,
+      "swap": false,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 28,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.609,
+      "timeouts": 0,
+      "nodes": 84000
+    },
+    {
+      "seed": 50005,
+      "swap": true,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 41,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.618,
+      "timeouts": 0,
+      "nodes": 123000
+    },
+    {
+      "seed": 50006,
+      "swap": false,
+      "opponent": "random",
+      "outcome": "win",
+      "turns": 24,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.671,
+      "timeouts": 0,
+      "nodes": 72000
+    },
+    {
+      "seed": 50001,
+      "swap": false,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 95,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.928,
+      "timeouts": 0,
+      "nodes": 266358
+    },
+    {
+      "seed": 50001,
+      "swap": true,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 86,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 8.994,
+      "timeouts": 0,
+      "nodes": 252035
+    },
+    {
+      "seed": 50002,
+      "swap": false,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 43,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "max_move_ms": 8.74,
+      "timeouts": 0,
+      "nodes": 120090
+    },
+    {
+      "seed": 50002,
+      "swap": true,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 11,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.511,
+      "timeouts": 0,
+      "nodes": 33000
+    },
+    {
+      "seed": 50003,
+      "swap": false,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 41,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.007,
+      "timeouts": 0,
+      "nodes": 123000
+    },
+    {
+      "seed": 50003,
+      "swap": true,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 155,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.349,
+      "timeouts": 0,
+      "nodes": 459029
+    },
+    {
+      "seed": 50004,
+      "swap": false,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 108,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 8.597,
+      "timeouts": 0,
+      "nodes": 321008
+    },
+    {
+      "seed": 50004,
+      "swap": true,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 96,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "max_move_ms": 8.429,
+      "timeouts": 0,
+      "nodes": 285008
+    },
+    {
+      "seed": 50005,
+      "swap": false,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 131,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 9.135,
+      "timeouts": 0,
+      "nodes": 377080
+    },
+    {
+      "seed": 50005,
+      "swap": true,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 130,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.969,
+      "timeouts": 0,
+      "nodes": 374009
+    },
+    {
+      "seed": 50006,
+      "swap": false,
+      "opponent": "greedy",
+      "outcome": "win",
+      "turns": 73,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 9.218,
+      "timeouts": 0,
+      "nodes": 213038
+    },
+    {
+      "seed": 50001,
+      "swap": false,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 14,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.951,
+      "timeouts": 0,
+      "nodes": 42000
+    },
+    {
+      "seed": 50001,
+      "swap": true,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 12,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.796,
+      "timeouts": 0,
+      "nodes": 36000
+    },
+    {
+      "seed": 50002,
+      "swap": false,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 39,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.493,
+      "timeouts": 0,
+      "nodes": 116867
+    },
+    {
+      "seed": 50002,
+      "swap": true,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 17,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.708,
+      "timeouts": 0,
+      "nodes": 51000
+    },
+    {
+      "seed": 50003,
+      "swap": false,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 15,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.301,
+      "timeouts": 0,
+      "nodes": 43709
+    },
+    {
+      "seed": 50003,
+      "swap": true,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 13,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.636,
+      "timeouts": 0,
+      "nodes": 39000
+    },
+    {
+      "seed": 50004,
+      "swap": false,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 11,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.519,
+      "timeouts": 0,
+      "nodes": 30320
+    },
+    {
+      "seed": 50004,
+      "swap": true,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 11,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.362,
+      "timeouts": 0,
+      "nodes": 30318
+    },
+    {
+      "seed": 50005,
+      "swap": false,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 16,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 7.946,
+      "timeouts": 0,
+      "nodes": 48000
+    },
+    {
+      "seed": 50005,
+      "swap": true,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 17,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.073,
+      "timeouts": 0,
+      "nodes": 51000
+    },
+    {
+      "seed": 50006,
+      "swap": false,
+      "opponent": "space",
+      "outcome": "win",
+      "turns": 11,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 8.959,
+      "timeouts": 0,
+      "nodes": 30694
+    },
+    {
+      "seed": 50001,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 340,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 9.227,
+      "timeouts": 0,
+      "nodes": 1008341
+    },
+    {
+      "seed": 50001,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 163,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 9.356,
+      "timeouts": 0,
+      "nodes": 474147
+    },
+    {
+      "seed": 50002,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 163,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 8.623,
+      "timeouts": 0,
+      "nodes": 476591
+    },
+    {
+      "seed": 50002,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 41,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 8.862,
+      "timeouts": 0,
+      "nodes": 106249
+    },
+    {
+      "seed": 50003,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 329,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.387,
+      "timeouts": 0,
+      "nodes": 972626
+    },
+    {
+      "seed": 50003,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 21,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.298,
+      "timeouts": 0,
+      "nodes": 46012
+    },
+    {
+      "seed": 50004,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 324,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 9.202,
+      "timeouts": 0,
+      "nodes": 952946
+    },
+    {
+      "seed": 50004,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "loss",
+      "turns": 343,
+      "causes": [
+        "head-collision",
+        ""
+      ],
+      "max_move_ms": 8.888,
+      "timeouts": 0,
+      "nodes": 1017521
+    },
+    {
+      "seed": 50005,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 180,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.792,
+      "timeouts": 0,
+      "nodes": 537028
+    },
+    {
+      "seed": 50005,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 192,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 8.88,
+      "timeouts": 0,
+      "nodes": 561482
+    },
+    {
+      "seed": 50006,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 258,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "max_move_ms": 9.422,
+      "timeouts": 0,
+      "nodes": 760822
+    }
+  ]
+}

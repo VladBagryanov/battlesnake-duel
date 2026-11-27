@@ -1,0 +1,24 @@
+name: Check and single CPU latency
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.27.4'
+      - run: go test ./... -count=1
+      - run: go vet ./...
+      - run: go build -buildvcs=false -trimpath -o bin/snake ./cmd/snake
+      - run: go build -buildvcs=false -trimpath -o bin/arena ./cmd/arena
+      - run: bin/arena -pairs 2 -seed 90001 -nodes 2000 -opponents baseline -out artifacts/ci
+      - run: python3 scripts/benchmark_http.py --requests artifacts/ci/requests.jsonl --count 100 --pin-cpu --out artifacts/latency-linux.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation
+          path: artifacts/

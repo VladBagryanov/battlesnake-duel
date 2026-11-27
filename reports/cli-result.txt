@@ -1,0 +1,6 @@
+INFO 02:14:51.819071 Turn: 246, Snakes Alive: [Duelist, LocalBaseline], Food: 11, Hazards: 0
+INFO 02:14:51.819611 Turn: 247, Snakes Alive: [Duelist, LocalBaseline], Food: 10, Hazards: 0
+INFO 02:14:51.819803 Turn: 248, Snakes Alive: [Duelist, LocalBaseline], Food: 10, Hazards: 0
+INFO 02:14:51.819979 Turn: 249, Snakes Alive: [Duelist], Food: 10, Hazards: 0
+INFO 02:14:51.820293 Game completed after 250 turns. Duelist was the winner.
+INFO 02:14:51.822142 Wrote 252 lines to output file: artifacts/cli/game.json

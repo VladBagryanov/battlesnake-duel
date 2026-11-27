@@ -1,0 +1,171 @@
+[
+  {
+    "index": 0,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": true
+  },
+  {
+    "index": 1,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 135
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 2,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 14.399999999999999,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 3,
+    "weights": {
+      "space": 2.4,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 4,
+    "weights": {
+      "space": 2,
+      "territory": 2.55,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 5,
+    "weights": {
+      "space": 1.3,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 0.9583333333333334,
+    "promoted": false
+  },
+  {
+    "index": 6,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 10.2,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 7,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 14.399999999999999,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 8,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 58.5
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 9,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 15.299999999999999,
+      "food": 5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 10,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 135
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 11,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 7.5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  },
+  {
+    "index": 12,
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 4.25,
+      "mobility": 12,
+      "trap": 90
+    },
+    "score": 1,
+    "promoted": false
+  }
+]

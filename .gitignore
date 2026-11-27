@@ -1,0 +1,7 @@
+.tools/
+bin/
+artifacts/
+*.prof
+.DS_Store
+
+__pycache__/

@@ -1,0 +1,55 @@
+?   	battlesnake-duel/cmd/arena	[no test files]
+?   	battlesnake-duel/cmd/snake	[no test files]
+=== RUN   TestSearchMatchesExhaustive
+--- PASS: TestSearchMatchesExhaustive (0.00s)
+=== RUN   TestDeadlineAndNodeFallback
+--- PASS: TestDeadlineAndNodeFallback (0.00s)
+=== RUN   TestDeterministicNodeBudget
+--- PASS: TestDeterministicNodeBudget (0.01s)
+=== RUN   TestNoEscapeStillReturnsMove
+--- PASS: TestNoEscapeStillReturnsMove (0.00s)
+=== RUN   TestTerminalPriority
+--- PASS: TestTerminalPriority (0.00s)
+=== RUN   TestSearchAcrossPositions
+--- PASS: TestSearchAcrossPositions (0.04s)
+PASS
+ok  	battlesnake-duel/internal/bot	0.362s
+=== RUN   TestEdgeTransitions
+=== RUN   TestEdgeTransitions/wall
+=== RUN   TestEdgeTransitions/own-tail
+=== RUN   TestEdgeTransitions/duplicate-tail
+=== RUN   TestEdgeTransitions/coiled
+=== RUN   TestEdgeTransitions/eat-last-health
+=== RUN   TestEdgeTransitions/equal-heads
+=== RUN   TestEdgeTransitions/unequal-heads
+=== RUN   TestEdgeTransitions/both-eat
+=== RUN   TestEdgeTransitions/starved-body-disappears
+=== RUN   TestEdgeTransitions/hazard-food
+=== RUN   TestEdgeTransitions/hazard-stacks
+--- PASS: TestEdgeTransitions (0.00s)
+    --- PASS: TestEdgeTransitions/wall (0.00s)
+    --- PASS: TestEdgeTransitions/own-tail (0.00s)
+    --- PASS: TestEdgeTransitions/duplicate-tail (0.00s)
+    --- PASS: TestEdgeTransitions/coiled (0.00s)
+    --- PASS: TestEdgeTransitions/eat-last-health (0.00s)
+    --- PASS: TestEdgeTransitions/equal-heads (0.00s)
+    --- PASS: TestEdgeTransitions/unequal-heads (0.00s)
+    --- PASS: TestEdgeTransitions/both-eat (0.00s)
+    --- PASS: TestEdgeTransitions/starved-body-disappears (0.00s)
+    --- PASS: TestEdgeTransitions/hazard-food (0.00s)
+    --- PASS: TestEdgeTransitions/hazard-stacks (0.00s)
+=== RUN   TestRandomReachableTransitions
+    game_test.go:146: Compared 78928 joint transitions
+--- PASS: TestRandomReachableTransitions (0.23s)
+PASS
+ok  	battlesnake-duel/internal/game	0.749s
+=== RUN   TestReproducibleMatches
+--- PASS: TestReproducibleMatches (0.19s)
+PASS
+ok  	battlesnake-duel/internal/match	0.956s
+=== RUN   TestProtocol
+--- PASS: TestProtocol (0.01s)
+=== RUN   TestMalformedRequests
+--- PASS: TestMalformedRequests (0.00s)
+PASS
+ok  	battlesnake-duel/internal/server	1.030s
