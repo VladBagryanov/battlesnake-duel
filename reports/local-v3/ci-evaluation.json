@@ -1,0 +1,88 @@
+{
+  "engine": "BattlesnakeOfficial/rules v1.2.3",
+  "go": "go1.27.4",
+  "platform": "linux/amd64",
+  "node_budget": 2000,
+  "max_depth": 64,
+  "wall_time": false,
+  "weights": {
+    "temporal": true,
+    "space": 2,
+    "territory": 3,
+    "length": 54,
+    "food": 12,
+    "mobility": 12,
+    "trap": 90
+  },
+  "seed_start": 90001,
+  "seed_count": 2,
+  "max_turns": 500,
+  "summary": {
+    "baseline": {
+      "games": 4,
+      "wins": 4,
+      "losses": 0,
+      "draws": 0,
+      "timeouts": 0,
+      "max_move_ms": 5.729
+    }
+  },
+  "results": [
+    {
+      "seed": 90001,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 45,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "max_move_ms": 3.465,
+      "timeouts": 0,
+      "nodes": 79358
+    },
+    {
+      "seed": 90001,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 168,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 5.729,
+      "timeouts": 0,
+      "nodes": 328566
+    },
+    {
+      "seed": 90002,
+      "swap": false,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 75,
+      "causes": [
+        "",
+        "wall-collision"
+      ],
+      "max_move_ms": 4.973,
+      "timeouts": 0,
+      "nodes": 138233
+    },
+    {
+      "seed": 90002,
+      "swap": true,
+      "opponent": "baseline",
+      "outcome": "win",
+      "turns": 167,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "max_move_ms": 4.038,
+      "timeouts": 0,
+      "nodes": 323796
+    }
+  ]
+}
