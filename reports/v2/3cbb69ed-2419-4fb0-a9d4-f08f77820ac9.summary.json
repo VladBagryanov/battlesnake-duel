@@ -1,0 +1,45 @@
+{
+  "id": "3cbb69ed-2419-4fb0-a9d4-f08f77820ac9",
+  "url": "https://arena.battlesnake.com/games/3cbb69ed-2419-4fb0-a9d4-f08f77820ac9",
+  "status": "complete",
+  "turn": 67,
+  "snakes": [
+    {
+      "ID": "bb505d1d-3bac-4a94-bb41-2191170bdf37",
+      "Name": "Bagryanov Duel Test N",
+      "Health": 89,
+      "Death": null,
+      "Latency": "271",
+      "Error": "",
+      "moves": 67,
+      "errors": 1,
+      "over_500ms": 1,
+      "p95_ms": 314.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    },
+    {
+      "ID": "f982ef0b-1d58-4eee-b820-74cd9405bc57",
+      "Name": "novice",
+      "Health": 86,
+      "Death": {
+        "Cause": "self-collision",
+        "EliminatedBy": "f982ef0b-1d58-4eee-b820-74cd9405bc57",
+        "Turn": 67
+      },
+      "Latency": "500",
+      "Error": "A response was not received before the timeout",
+      "moves": 67,
+      "errors": 1,
+      "over_500ms": 1,
+      "p95_ms": 122.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    }
+  ],
+  "winner": "Bagryanov Duel Test N"
+}

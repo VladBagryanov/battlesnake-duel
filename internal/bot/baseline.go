@@ -8,7 +8,7 @@ import (
 // Baseline policies are written for this project; they are not course reference snakes.
 func Baseline(s game.State, policy string, rng *rand.Rand) game.Move {
 	if policy == "baseline" {
-		return Fallback(s, DefaultWeights())
+		return Fallback(s, PublishedWeights())
 	}
 	legal := []game.Move{}
 	best := -1e30

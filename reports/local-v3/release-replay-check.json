@@ -1,0 +1,8 @@
+{
+  "games": 2,
+  "seed": 84001,
+  "both_assignments": true,
+  "all_states_and_moves_identical": true,
+  "binary_sha256": "afebb71cef3126da7b18f62f96c35a12ba0f88a706672fb1f4f938befbaad73f",
+  "note": "Explicit finalist and published-v2 policies reproduce held-out trajectories after promoting defaults. Wall-clock diagnostics excluded."
+}

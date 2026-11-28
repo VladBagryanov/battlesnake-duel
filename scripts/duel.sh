@@ -12,9 +12,9 @@ sockets=[]
 for port in (18080,18081):
  s=socket.socket();s.bind(('127.0.0.1',port));sockets.append(s)
 PY
-PORT=18080 POLICY=search bin/snake > artifacts/cli/search.log 2>&1 &
+HOST=127.0.0.1 PORT=18080 POLICY=search bin/snake > artifacts/cli/search.log 2>&1 &
 FIRST=$!
-PORT=18081 POLICY="${OPPONENT:-baseline}" bin/snake > artifacts/cli/opponent.log 2>&1 &
+HOST=127.0.0.1 PORT=18081 POLICY="${OPPONENT:-baseline}" bin/snake > artifacts/cli/opponent.log 2>&1 &
 SECOND=$!
 trap 'kill "$FIRST" "$SECOND" 2>/dev/null || true' EXIT INT TERM
 python3 - <<'PY'

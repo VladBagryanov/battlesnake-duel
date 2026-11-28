@@ -1,0 +1,7805 @@
+{
+  "manifests": [
+    {
+      "binary_sha256": "893960afaf6cc40f9169791245810c9300638157ae75ffc92694c3a4524ade9f",
+      "board": "Standard 11x11; minimumFood=1; foodSpawnChance=15",
+      "engine": "BattlesnakeOfficial/rules v1.2.3",
+      "expected_games": 64,
+      "go": "go1.27.4",
+      "gomaxprocs": 1,
+      "plan": {
+        "stage": "test",
+        "nodes": 2000,
+        "move_ms": 0,
+        "max_turns": 500,
+        "players": [
+          {
+            "name": "finalist",
+            "weights": {
+              "temporal": true,
+              "space": 2,
+              "territory": 3,
+              "length": 54,
+              "food": 12,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "published-v2",
+            "weights": {
+              "space": 2,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "balanced-v2",
+            "weights": {
+              "space": 2,
+              "territory": 6,
+              "length": 36,
+              "food": 8,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "space-v2",
+            "weights": {
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          },
+          {
+            "name": "temporal-space",
+            "weights": {
+              "temporal": true,
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          }
+        ],
+        "pairs": [
+          [
+            "finalist",
+            "published-v2"
+          ]
+        ],
+        "seeds": [
+          84001,
+          84002,
+          84003,
+          84004,
+          84005,
+          84006,
+          84007,
+          84008,
+          84009,
+          84010,
+          84011,
+          84012,
+          84013,
+          84014,
+          84015,
+          84016,
+          84017,
+          84018,
+          84019,
+          84020,
+          84021,
+          84022,
+          84023,
+          84024,
+          84025,
+          84026,
+          84027,
+          84028,
+          84029,
+          84030,
+          84031,
+          84032
+        ]
+      },
+      "platform": "darwin/arm64",
+      "results_sha256": "d33a5fdfd3a802e344927b2791dfee114297585257ddf086c63ff3f778d2c275"
+    },
+    {
+      "binary_sha256": "893960afaf6cc40f9169791245810c9300638157ae75ffc92694c3a4524ade9f",
+      "board": "Standard 11x11; minimumFood=1; foodSpawnChance=15",
+      "engine": "BattlesnakeOfficial/rules v1.2.3",
+      "expected_games": 64,
+      "go": "go1.27.4",
+      "gomaxprocs": 1,
+      "plan": {
+        "stage": "test",
+        "nodes": 2000,
+        "move_ms": 0,
+        "max_turns": 500,
+        "players": [
+          {
+            "name": "finalist",
+            "weights": {
+              "temporal": true,
+              "space": 2,
+              "territory": 3,
+              "length": 54,
+              "food": 12,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "published-v2",
+            "weights": {
+              "space": 2,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "balanced-v2",
+            "weights": {
+              "space": 2,
+              "territory": 6,
+              "length": 36,
+              "food": 8,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "space-v2",
+            "weights": {
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          },
+          {
+            "name": "temporal-space",
+            "weights": {
+              "temporal": true,
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          }
+        ],
+        "pairs": [
+          [
+            "finalist",
+            "balanced-v2"
+          ]
+        ],
+        "seeds": [
+          84001,
+          84002,
+          84003,
+          84004,
+          84005,
+          84006,
+          84007,
+          84008,
+          84009,
+          84010,
+          84011,
+          84012,
+          84013,
+          84014,
+          84015,
+          84016,
+          84017,
+          84018,
+          84019,
+          84020,
+          84021,
+          84022,
+          84023,
+          84024,
+          84025,
+          84026,
+          84027,
+          84028,
+          84029,
+          84030,
+          84031,
+          84032
+        ]
+      },
+      "platform": "darwin/arm64",
+      "results_sha256": "e255bbb263c3009a266aab31f8c2244e2ead3852563bc452d001a3b8a58559f7"
+    },
+    {
+      "binary_sha256": "893960afaf6cc40f9169791245810c9300638157ae75ffc92694c3a4524ade9f",
+      "board": "Standard 11x11; minimumFood=1; foodSpawnChance=15",
+      "engine": "BattlesnakeOfficial/rules v1.2.3",
+      "expected_games": 64,
+      "go": "go1.27.4",
+      "gomaxprocs": 1,
+      "plan": {
+        "stage": "test",
+        "nodes": 2000,
+        "move_ms": 0,
+        "max_turns": 500,
+        "players": [
+          {
+            "name": "finalist",
+            "weights": {
+              "temporal": true,
+              "space": 2,
+              "territory": 3,
+              "length": 54,
+              "food": 12,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "published-v2",
+            "weights": {
+              "space": 2,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "balanced-v2",
+            "weights": {
+              "space": 2,
+              "territory": 6,
+              "length": 36,
+              "food": 8,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "space-v2",
+            "weights": {
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          },
+          {
+            "name": "temporal-space",
+            "weights": {
+              "temporal": true,
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          }
+        ],
+        "pairs": [
+          [
+            "finalist",
+            "space-v2"
+          ]
+        ],
+        "seeds": [
+          84001,
+          84002,
+          84003,
+          84004,
+          84005,
+          84006,
+          84007,
+          84008,
+          84009,
+          84010,
+          84011,
+          84012,
+          84013,
+          84014,
+          84015,
+          84016,
+          84017,
+          84018,
+          84019,
+          84020,
+          84021,
+          84022,
+          84023,
+          84024,
+          84025,
+          84026,
+          84027,
+          84028,
+          84029,
+          84030,
+          84031,
+          84032
+        ]
+      },
+      "platform": "darwin/arm64",
+      "results_sha256": "daa7d4b1c2c1ed6f7d62bc7969cc4a5626da51d5ba64e45652edd82f856c6c29"
+    },
+    {
+      "binary_sha256": "893960afaf6cc40f9169791245810c9300638157ae75ffc92694c3a4524ade9f",
+      "board": "Standard 11x11; minimumFood=1; foodSpawnChance=15",
+      "engine": "BattlesnakeOfficial/rules v1.2.3",
+      "expected_games": 64,
+      "go": "go1.27.4",
+      "gomaxprocs": 1,
+      "plan": {
+        "stage": "test",
+        "nodes": 2000,
+        "move_ms": 0,
+        "max_turns": 500,
+        "players": [
+          {
+            "name": "finalist",
+            "weights": {
+              "temporal": true,
+              "space": 2,
+              "territory": 3,
+              "length": 54,
+              "food": 12,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "published-v2",
+            "weights": {
+              "space": 2,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "balanced-v2",
+            "weights": {
+              "space": 2,
+              "territory": 6,
+              "length": 36,
+              "food": 8,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "space-v2",
+            "weights": {
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          },
+          {
+            "name": "temporal-space",
+            "weights": {
+              "temporal": true,
+              "space": 8,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 150
+            }
+          }
+        ],
+        "pairs": [
+          [
+            "finalist",
+            "temporal-space"
+          ]
+        ],
+        "seeds": [
+          84001,
+          84002,
+          84003,
+          84004,
+          84005,
+          84006,
+          84007,
+          84008,
+          84009,
+          84010,
+          84011,
+          84012,
+          84013,
+          84014,
+          84015,
+          84016,
+          84017,
+          84018,
+          84019,
+          84020,
+          84021,
+          84022,
+          84023,
+          84024,
+          84025,
+          84026,
+          84027,
+          84028,
+          84029,
+          84030,
+          84031,
+          84032
+        ]
+      },
+      "platform": "darwin/arm64",
+      "results_sha256": "5fa039174f2692a9fb191a104186893d04e14f7efe7d6eb82bbe471de33201ad"
+    }
+  ],
+  "summary": [
+    {
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "games": 64,
+      "seed_pairs": 32,
+      "wins": 56,
+      "losses": 5,
+      "draws": 3,
+      "turn_limit_draws": 3,
+      "score": 0.8984375,
+      "paired_bootstrap_95": [
+        0.828125,
+        0.9609375
+      ],
+      "seed_hoeffding_95": [
+        0.6583568021700198,
+        1
+      ],
+      "deaths": [
+        {
+          "snake-collision": 2,
+          "snake-self-collision": 3
+        },
+        {
+          "snake-self-collision": 29,
+          "head-collision": 20,
+          "snake-collision": 6,
+          "out-of-health": 1
+        }
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "max_move_ms": [
+        131.372,
+        195.527
+      ]
+    },
+    {
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "games": 64,
+      "seed_pairs": 32,
+      "wins": 53,
+      "losses": 9,
+      "draws": 2,
+      "turn_limit_draws": 2,
+      "score": 0.84375,
+      "paired_bootstrap_95": [
+        0.75,
+        0.921875
+      ],
+      "seed_hoeffding_95": [
+        0.6036693021700198,
+        1
+      ],
+      "deaths": [
+        {
+          "snake-self-collision": 5,
+          "head-collision": 1,
+          "snake-collision": 3
+        },
+        {
+          "head-collision": 25,
+          "snake-self-collision": 25,
+          "snake-collision": 3
+        }
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "max_move_ms": [
+        123.269,
+        180.777
+      ]
+    },
+    {
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "games": 64,
+      "seed_pairs": 32,
+      "wins": 56,
+      "losses": 8,
+      "draws": 0,
+      "turn_limit_draws": 0,
+      "score": 0.875,
+      "paired_bootstrap_95": [
+        0.78125,
+        0.953125
+      ],
+      "seed_hoeffding_95": [
+        0.6349193021700198,
+        1
+      ],
+      "deaths": [
+        {
+          "snake-self-collision": 6,
+          "snake-collision": 2
+        },
+        {
+          "snake-self-collision": 28,
+          "head-collision": 23,
+          "snake-collision": 4,
+          "out-of-health": 1
+        }
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "max_move_ms": [
+        214.331,
+        69.57
+      ]
+    },
+    {
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "games": 64,
+      "seed_pairs": 32,
+      "wins": 36,
+      "losses": 22,
+      "draws": 6,
+      "turn_limit_draws": 6,
+      "score": 0.609375,
+      "paired_bootstrap_95": [
+        0.484375,
+        0.7265625
+      ],
+      "seed_hoeffding_95": [
+        0.3692943021700198,
+        0.8494556978299802
+      ],
+      "deaths": [
+        {
+          "snake-self-collision": 6,
+          "snake-collision": 11,
+          "head-collision": 3,
+          "out-of-health": 2
+        },
+        {
+          "snake-self-collision": 22,
+          "snake-collision": 3,
+          "out-of-health": 1,
+          "head-collision": 10
+        }
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "max_move_ms": [
+        181.468,
+        180.267
+      ]
+    }
+  ],
+  "results": [
+    {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 285,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        559193,
+        559220
+      ],
+      "max_move_ms": [
+        8.892,
+        7.707
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.28451725
+    },
+    {
+      "seed": 84001,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 334,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        657519,
+        657721
+      ],
+      "max_move_ms": [
+        7.659,
+        7.597
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.635791375
+    },
+    {
+      "seed": 84002,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 369,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        724151,
+        718182
+      ],
+      "max_move_ms": [
+        7.422,
+        7.958
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.903016333
+    },
+    {
+      "seed": 84002,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 339,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        668158,
+        668116
+      ],
+      "max_move_ms": [
+        30.595,
+        28.233
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.263246958
+    },
+    {
+      "seed": 84003,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 321,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        631227,
+        631191
+      ],
+      "max_move_ms": [
+        12.562,
+        12.813
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.074048209
+    },
+    {
+      "seed": 84003,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 311,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        610476,
+        610366
+      ],
+      "max_move_ms": [
+        10.238,
+        10.364
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.84257425
+    },
+    {
+      "seed": 84004,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 289,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        568380,
+        568419
+      ],
+      "max_move_ms": [
+        7.211,
+        7.485
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.158691417
+    },
+    {
+      "seed": 84004,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 245,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        479154,
+        479074
+      ],
+      "max_move_ms": [
+        77.956,
+        42.805
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.243063292
+    },
+    {
+      "seed": 84005,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 371,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        731039,
+        724477
+      ],
+      "max_move_ms": [
+        8.012,
+        7.713
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.144733917
+    },
+    {
+      "seed": 84005,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 227,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        443153,
+        443122
+      ],
+      "max_move_ms": [
+        7.143,
+        7.7
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.66848525
+    },
+    {
+      "seed": 84006,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 343,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        675492,
+        675605
+      ],
+      "max_move_ms": [
+        7.297,
+        7.518
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.676841
+    },
+    {
+      "seed": 84006,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 265,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        520084,
+        519668
+      ],
+      "max_move_ms": [
+        10.106,
+        9.909
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.215509833
+    },
+    {
+      "seed": 84007,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 260,
+      "causes": [
+        "head-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        510656,
+        510690
+      ],
+      "max_move_ms": [
+        7.525,
+        7.568
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.036208167
+    },
+    {
+      "seed": 84007,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 292,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        571952,
+        567673
+      ],
+      "max_move_ms": [
+        7.502,
+        7.861
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.269863958
+    },
+    {
+      "seed": 84008,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 215,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        416899,
+        416937
+      ],
+      "max_move_ms": [
+        9.663,
+        10.375
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.7201136249999998
+    },
+    {
+      "seed": 84008,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 303,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        595242,
+        590376
+      ],
+      "max_move_ms": [
+        82.64,
+        20.481
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.43860475
+    },
+    {
+      "seed": 84009,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 459,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        907277,
+        907351
+      ],
+      "max_move_ms": [
+        10.014,
+        10.729
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.501159041
+    },
+    {
+      "seed": 84009,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 279,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        548231,
+        540410
+      ],
+      "max_move_ms": [
+        7.572,
+        7.628
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.278626667
+    },
+    {
+      "seed": 84010,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 323,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        634296,
+        634174
+      ],
+      "max_move_ms": [
+        7.396,
+        7.603
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.70893975
+    },
+    {
+      "seed": 84010,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 410,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        804808,
+        805117
+      ],
+      "max_move_ms": [
+        11.591,
+        9.804
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.736794083
+    },
+    {
+      "seed": 84011,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 383,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        755928,
+        756007
+      ],
+      "max_move_ms": [
+        17.256,
+        22.055
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.4856785
+    },
+    {
+      "seed": 84011,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 292,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        573115,
+        572408
+      ],
+      "max_move_ms": [
+        11.496,
+        9.819
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.553791833
+    },
+    {
+      "seed": 84012,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 273,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        534614,
+        536038
+      ],
+      "max_move_ms": [
+        7.64,
+        7.522
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.267728417
+    },
+    {
+      "seed": 84012,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 275,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        539512,
+        539448
+      ],
+      "max_move_ms": [
+        7.482,
+        7.711
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.215008791
+    },
+    {
+      "seed": 84013,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 289,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        567578,
+        567528
+      ],
+      "max_move_ms": [
+        11.066,
+        138.507
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.562093208
+    },
+    {
+      "seed": 84013,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 366,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        717122,
+        717128
+      ],
+      "max_move_ms": [
+        7.357,
+        7.563
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.960262125
+    },
+    {
+      "seed": 84014,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 450,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        889747,
+        878280
+      ],
+      "max_move_ms": [
+        7.163,
+        7.262
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.3511965
+    },
+    {
+      "seed": 84014,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 305,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        600615,
+        600620
+      ],
+      "max_move_ms": [
+        7.413,
+        7.646
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.531979917
+    },
+    {
+      "seed": 84015,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 459,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        912134,
+        907643
+      ],
+      "max_move_ms": [
+        9.282,
+        8.824
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.7653645000000004
+    },
+    {
+      "seed": 84015,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 325,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        638584,
+        638519
+      ],
+      "max_move_ms": [
+        8.136,
+        8.474
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.571126541
+    },
+    {
+      "seed": 84016,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 364,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        716898,
+        716780
+      ],
+      "max_move_ms": [
+        7.335,
+        7.553
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.843371542
+    },
+    {
+      "seed": 84016,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 371,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        734394,
+        732744
+      ],
+      "max_move_ms": [
+        9.892,
+        9.561
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.31393925
+    },
+    {
+      "seed": 84017,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 317,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        624602,
+        621900
+      ],
+      "max_move_ms": [
+        11.396,
+        12.512
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.163519375
+    },
+    {
+      "seed": 84017,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 315,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        626042,
+        619572
+      ],
+      "max_move_ms": [
+        16.611,
+        11.997
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.204803917
+    },
+    {
+      "seed": 84018,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 217,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        423338,
+        423317
+      ],
+      "max_move_ms": [
+        10.033,
+        10.883
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.053645292
+    },
+    {
+      "seed": 84018,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 349,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        690186,
+        688305
+      ],
+      "max_move_ms": [
+        15.733,
+        13.173
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.551311791
+    },
+    {
+      "seed": 84019,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 249,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        486350,
+        480329
+      ],
+      "max_move_ms": [
+        123.269,
+        130.094
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.849524625
+    },
+    {
+      "seed": 84019,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 325,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        644130,
+        641355
+      ],
+      "max_move_ms": [
+        9.509,
+        10.101
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.339392292
+    },
+    {
+      "seed": 84020,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 193,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        375224,
+        375237
+      ],
+      "max_move_ms": [
+        9.858,
+        10.32
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.8074383750000003
+    },
+    {
+      "seed": 84020,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 323,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        636825,
+        632902
+      ],
+      "max_move_ms": [
+        11.52,
+        13.949
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.431672875
+    },
+    {
+      "seed": 84021,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 299,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        588416,
+        588350
+      ],
+      "max_move_ms": [
+        10.714,
+        12.793
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.451441334
+    },
+    {
+      "seed": 84021,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 252,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        494386,
+        494325
+      ],
+      "max_move_ms": [
+        11.678,
+        10.59
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.714777125
+    },
+    {
+      "seed": 84022,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 256,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        500147,
+        500206
+      ],
+      "max_move_ms": [
+        13.495,
+        12.924
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.137713167
+    },
+    {
+      "seed": 84022,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 320,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        628522,
+        628369
+      ],
+      "max_move_ms": [
+        9.912,
+        10.753
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.643609959
+    },
+    {
+      "seed": 84023,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 298,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        585389,
+        585418
+      ],
+      "max_move_ms": [
+        10.759,
+        10.874
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.52960125
+    },
+    {
+      "seed": 84023,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 301,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        591372,
+        591313
+      ],
+      "max_move_ms": [
+        10.441,
+        10.69
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.390743958
+    },
+    {
+      "seed": 84024,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 324,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        640367,
+        637037
+      ],
+      "max_move_ms": [
+        77.878,
+        180.777
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.866235541
+    },
+    {
+      "seed": 84024,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 348,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        680536,
+        680466
+      ],
+      "max_move_ms": [
+        11.108,
+        11.558
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.171214084
+    },
+    {
+      "seed": 84025,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 447,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        875530,
+        874338
+      ],
+      "max_move_ms": [
+        71.612,
+        134.735
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.027274875
+    },
+    {
+      "seed": 84025,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 291,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        574411,
+        574409
+      ],
+      "max_move_ms": [
+        19.344,
+        25.959
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.364931375
+    },
+    {
+      "seed": 84026,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        11.829,
+        12.411
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.8862025
+    },
+    {
+      "seed": 84026,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        9.603,
+        10.26
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.762332166
+    },
+    {
+      "seed": 84027,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 285,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        562408,
+        561188
+      ],
+      "max_move_ms": [
+        9.988,
+        9.947
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.7945985
+    },
+    {
+      "seed": 84027,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 299,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        587394,
+        587848
+      ],
+      "max_move_ms": [
+        11.294,
+        11.515
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.988807334
+    },
+    {
+      "seed": 84028,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 275,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        539299,
+        537358
+      ],
+      "max_move_ms": [
+        12.16,
+        10.95
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.277753
+    },
+    {
+      "seed": 84028,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 249,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        487220,
+        487197
+      ],
+      "max_move_ms": [
+        27.251,
+        12.237
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.134335542
+    },
+    {
+      "seed": 84029,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 351,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        689408,
+        689615
+      ],
+      "max_move_ms": [
+        7.728,
+        7.58
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.5795155
+    },
+    {
+      "seed": 84029,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 487,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        966359,
+        964210
+      ],
+      "max_move_ms": [
+        31.055,
+        10.241
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.885828584
+    },
+    {
+      "seed": 84030,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 280,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        548627,
+        548576
+      ],
+      "max_move_ms": [
+        7.461,
+        7.716
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.154883459
+    },
+    {
+      "seed": 84030,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 267,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        522915,
+        522819
+      ],
+      "max_move_ms": [
+        7.435,
+        7.772
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.02877
+    },
+    {
+      "seed": 84031,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 371,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        732184,
+        732415
+      ],
+      "max_move_ms": [
+        7.408,
+        7.677
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.949790041
+    },
+    {
+      "seed": 84031,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 294,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        578316,
+        572003
+      ],
+      "max_move_ms": [
+        7.197,
+        7.511
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.1782690000000002
+    },
+    {
+      "seed": 84032,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 323,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        635479,
+        634798
+      ],
+      "max_move_ms": [
+        7.291,
+        7.353
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.581698125
+    },
+    {
+      "seed": 84032,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 263,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        516620,
+        516549
+      ],
+      "max_move_ms": [
+        7.418,
+        7.298
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.049203375
+    },
+    {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 239,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        472129,
+        467585
+      ],
+      "max_move_ms": [
+        9.324,
+        7.813
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.883302333
+    },
+    {
+      "seed": 84001,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 332,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        653248,
+        653371
+      ],
+      "max_move_ms": [
+        7.598,
+        7.766
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.7505815
+    },
+    {
+      "seed": 84002,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 331,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        651203,
+        651160
+      ],
+      "max_move_ms": [
+        7.6,
+        7.951
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.815959
+    },
+    {
+      "seed": 84002,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        30.505,
+        26.244
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.759593292
+    },
+    {
+      "seed": 84003,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 299,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        590238,
+        588848
+      ],
+      "max_move_ms": [
+        8.113,
+        8.489
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.636142125
+    },
+    {
+      "seed": 84003,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 300,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        589797,
+        588334
+      ],
+      "max_move_ms": [
+        10.036,
+        10.392
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.6645837500000003
+    },
+    {
+      "seed": 84004,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 463,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        917390,
+        916665
+      ],
+      "max_move_ms": [
+        7.658,
+        7.436
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.424157167
+    },
+    {
+      "seed": 84004,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 277,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        542735,
+        542393
+      ],
+      "max_move_ms": [
+        131.372,
+        19.57
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.447100291
+    },
+    {
+      "seed": 84005,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 325,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        637506,
+        637603
+      ],
+      "max_move_ms": [
+        7.38,
+        7.646
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.5197605
+    },
+    {
+      "seed": 84005,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 359,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        708424,
+        706326
+      ],
+      "max_move_ms": [
+        7.121,
+        7.841
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.892725125
+    },
+    {
+      "seed": 84006,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 320,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        628919,
+        628503
+      ],
+      "max_move_ms": [
+        9.218,
+        7.628
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.630794416
+    },
+    {
+      "seed": 84006,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 305,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        597904,
+        598891
+      ],
+      "max_move_ms": [
+        8.636,
+        9.096
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.405959
+    },
+    {
+      "seed": 84007,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 286,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        560878,
+        561094
+      ],
+      "max_move_ms": [
+        7.492,
+        7.572
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.370978709
+    },
+    {
+      "seed": 84007,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 341,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        668535,
+        666541
+      ],
+      "max_move_ms": [
+        9.869,
+        9.78
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.7534618330000002
+    },
+    {
+      "seed": 84008,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 315,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        620125,
+        620125
+      ],
+      "max_move_ms": [
+        19.975,
+        75.143
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.536891166
+    },
+    {
+      "seed": 84008,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 421,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        831404,
+        828329
+      ],
+      "max_move_ms": [
+        10.657,
+        10.787
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.245261459
+    },
+    {
+      "seed": 84009,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 343,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        676125,
+        670694
+      ],
+      "max_move_ms": [
+        7.373,
+        8.071
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.730493791
+    },
+    {
+      "seed": 84009,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": -1,
+      "turns": 349,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        687742,
+        687823
+      ],
+      "max_move_ms": [
+        7.54,
+        7.282
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.775573333
+    },
+    {
+      "seed": 84010,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 299,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        585675,
+        586730
+      ],
+      "max_move_ms": [
+        17.715,
+        14.064
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.029222375
+    },
+    {
+      "seed": 84010,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 264,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        522290,
+        516093
+      ],
+      "max_move_ms": [
+        22.458,
+        17.588
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.447866125
+    },
+    {
+      "seed": 84011,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 353,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        694501,
+        692443
+      ],
+      "max_move_ms": [
+        10.674,
+        10.131
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.987141916
+    },
+    {
+      "seed": 84011,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 313,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        624008,
+        617886
+      ],
+      "max_move_ms": [
+        7.844,
+        7.92
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.558144542
+    },
+    {
+      "seed": 84012,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 236,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        464336,
+        463303
+      ],
+      "max_move_ms": [
+        7.456,
+        7.588
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.84186775
+    },
+    {
+      "seed": 84012,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 197,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        384325,
+        384130
+      ],
+      "max_move_ms": [
+        32.142,
+        103.654
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.54457625
+    },
+    {
+      "seed": 84013,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 274,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        540422,
+        539110
+      ],
+      "max_move_ms": [
+        7.618,
+        7.614
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.228612083
+    },
+    {
+      "seed": 84013,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 267,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        528132,
+        523964
+      ],
+      "max_move_ms": [
+        7.25,
+        7.443
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.132468042
+    },
+    {
+      "seed": 84014,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 362,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        713996,
+        713991
+      ],
+      "max_move_ms": [
+        7.153,
+        7.141
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.87799875
+    },
+    {
+      "seed": 84014,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        993911,
+        986774
+      ],
+      "max_move_ms": [
+        8.176,
+        7.517
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.109665041
+    },
+    {
+      "seed": 84015,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": -1,
+      "turns": 275,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        537957,
+        538256
+      ],
+      "max_move_ms": [
+        7.829,
+        7.735
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.246696333
+    },
+    {
+      "seed": 84015,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 496,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        978989,
+        978902
+      ],
+      "max_move_ms": [
+        7.602,
+        7.76
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.903153334
+    },
+    {
+      "seed": 84016,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 368,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        725249,
+        725398
+      ],
+      "max_move_ms": [
+        9.468,
+        8.17
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.951469458
+    },
+    {
+      "seed": 84016,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 286,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        560480,
+        560498
+      ],
+      "max_move_ms": [
+        10.62,
+        9.048
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.7780421669999997
+    },
+    {
+      "seed": 84017,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 273,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        536652,
+        536713
+      ],
+      "max_move_ms": [
+        10.064,
+        9.936
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.7464289170000002
+    },
+    {
+      "seed": 84017,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        9.964,
+        10.336
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.743510584
+    },
+    {
+      "seed": 84018,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 373,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        735529,
+        735477
+      ],
+      "max_move_ms": [
+        13.876,
+        16.226
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.299686208
+    },
+    {
+      "seed": 84018,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": -1,
+      "turns": 379,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        747636,
+        747669
+      ],
+      "max_move_ms": [
+        101.677,
+        81.28
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.220443875
+    },
+    {
+      "seed": 84019,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 113,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        215663,
+        215650
+      ],
+      "max_move_ms": [
+        9.982,
+        9.902
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 1.645141
+    },
+    {
+      "seed": 84019,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 350,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        690713,
+        689592
+      ],
+      "max_move_ms": [
+        10.256,
+        9.591
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.410208041
+    },
+    {
+      "seed": 84020,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 224,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        439225,
+        438967
+      ],
+      "max_move_ms": [
+        12.163,
+        11.895
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.229080959
+    },
+    {
+      "seed": 84020,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 423,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        835674,
+        835629
+      ],
+      "max_move_ms": [
+        12.268,
+        12.419
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.7972537079999995
+    },
+    {
+      "seed": 84021,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 288,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        570103,
+        567470
+      ],
+      "max_move_ms": [
+        11.399,
+        10.069
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.075397958
+    },
+    {
+      "seed": 84021,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 311,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        611353,
+        610355
+      ],
+      "max_move_ms": [
+        12.92,
+        11.766
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.592610875
+    },
+    {
+      "seed": 84022,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": -1,
+      "turns": 224,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        438272,
+        438329
+      ],
+      "max_move_ms": [
+        11.756,
+        11.312
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.615731375
+    },
+    {
+      "seed": 84022,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 344,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        682130,
+        676037
+      ],
+      "max_move_ms": [
+        10.261,
+        12.406
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.905076708
+    },
+    {
+      "seed": 84023,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 297,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        583262,
+        583208
+      ],
+      "max_move_ms": [
+        10.336,
+        11.069
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.3970308750000004
+    },
+    {
+      "seed": 84023,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 391,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        772727,
+        772105
+      ],
+      "max_move_ms": [
+        17.811,
+        195.527
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.5633975
+    },
+    {
+      "seed": 84024,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 332,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        653861,
+        653754
+      ],
+      "max_move_ms": [
+        69.829,
+        136.111
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.3982015
+    },
+    {
+      "seed": 84024,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 406,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        801870,
+        801835
+      ],
+      "max_move_ms": [
+        12.065,
+        11.51
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.307549375
+    },
+    {
+      "seed": 84025,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 254,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        497747,
+        497660
+      ],
+      "max_move_ms": [
+        28.043,
+        18.818
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.547945583
+    },
+    {
+      "seed": 84025,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 338,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        663121,
+        660957
+      ],
+      "max_move_ms": [
+        12.142,
+        13.037
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.506778834
+    },
+    {
+      "seed": 84026,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 222,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        434333,
+        434426
+      ],
+      "max_move_ms": [
+        9.093,
+        9.402
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.0706027909999998
+    },
+    {
+      "seed": 84026,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 229,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        444598,
+        444451
+      ],
+      "max_move_ms": [
+        10.031,
+        12.112
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.251688917
+    },
+    {
+      "seed": 84027,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 281,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        552965,
+        552943
+      ],
+      "max_move_ms": [
+        10.031,
+        10.349
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.768699167
+    },
+    {
+      "seed": 84027,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 274,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        537615,
+        537656
+      ],
+      "max_move_ms": [
+        11.035,
+        10.118
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.774611833
+    },
+    {
+      "seed": 84028,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 246,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        480404,
+        480408
+      ],
+      "max_move_ms": [
+        10.543,
+        10.596
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.362953042
+    },
+    {
+      "seed": 84028,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 293,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        574632,
+        574467
+      ],
+      "max_move_ms": [
+        33.713,
+        11.403
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.457712791
+    },
+    {
+      "seed": 84029,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 221,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        431595,
+        431529
+      ],
+      "max_move_ms": [
+        9.707,
+        10.871
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.556784292
+    },
+    {
+      "seed": 84029,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 330,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        649091,
+        649432
+      ],
+      "max_move_ms": [
+        8.731,
+        10.174
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.566538292
+    },
+    {
+      "seed": 84030,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 410,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        809377,
+        809342
+      ],
+      "max_move_ms": [
+        26.388,
+        20.545
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.226829042
+    },
+    {
+      "seed": 84030,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 277,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        543223,
+        543148
+      ],
+      "max_move_ms": [
+        7.344,
+        7.922
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.140147
+    },
+    {
+      "seed": 84031,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": -1,
+      "turns": 231,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        451119,
+        451089
+      ],
+      "max_move_ms": [
+        7.374,
+        7.515
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.85186375
+    },
+    {
+      "seed": 84031,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 292,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        578296,
+        572315
+      ],
+      "max_move_ms": [
+        7.231,
+        7.294
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.217777542
+    },
+    {
+      "seed": 84032,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 126,
+      "causes": [
+        "",
+        "out-of-health"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        242704,
+        243037
+      ],
+      "max_move_ms": [
+        7.054,
+        7.272
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 1.524852875
+    },
+    {
+      "seed": 84032,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 280,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        548388,
+        548578
+      ],
+      "max_move_ms": [
+        7.289,
+        7.466
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.262687041
+    },
+    {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 297,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        581856,
+        582125
+      ],
+      "max_move_ms": [
+        7.256,
+        7.534
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.389456833
+    },
+    {
+      "seed": 84001,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 287,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        563262,
+        562350
+      ],
+      "max_move_ms": [
+        7.472,
+        7.759
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.32612475
+    },
+    {
+      "seed": 84002,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 311,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        613004,
+        608180
+      ],
+      "max_move_ms": [
+        14.491,
+        16.54
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.395925333
+    },
+    {
+      "seed": 84002,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 355,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        695625,
+        695355
+      ],
+      "max_move_ms": [
+        47.071,
+        50.794
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.714249
+    },
+    {
+      "seed": 84003,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 287,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        563030,
+        563123
+      ],
+      "max_move_ms": [
+        214.331,
+        19.633
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.824728833
+    },
+    {
+      "seed": 84003,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 276,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        540999,
+        541305
+      ],
+      "max_move_ms": [
+        9.962,
+        9.212
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.391202167
+    },
+    {
+      "seed": 84004,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 291,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        570946,
+        571372
+      ],
+      "max_move_ms": [
+        9.272,
+        8.037
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.354456708
+    },
+    {
+      "seed": 84004,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 177,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        342980,
+        343094
+      ],
+      "max_move_ms": [
+        7.298,
+        7.812
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.129935958
+    },
+    {
+      "seed": 84005,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 343,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        676184,
+        676522
+      ],
+      "max_move_ms": [
+        7.528,
+        7.469
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.775294583
+    },
+    {
+      "seed": 84005,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 267,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        524198,
+        524179
+      ],
+      "max_move_ms": [
+        7.064,
+        7.628
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.038076042
+    },
+    {
+      "seed": 84006,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 153,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        297049,
+        297072
+      ],
+      "max_move_ms": [
+        7.401,
+        7.557
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 1.817460625
+    },
+    {
+      "seed": 84006,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 290,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        570862,
+        570006
+      ],
+      "max_move_ms": [
+        17.864,
+        16.95
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.667948
+    },
+    {
+      "seed": 84007,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 378,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        745841,
+        745846
+      ],
+      "max_move_ms": [
+        8.539,
+        7.543
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.902365417
+    },
+    {
+      "seed": 84007,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 309,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        608845,
+        608893
+      ],
+      "max_move_ms": [
+        7.714,
+        7.62
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.544863333
+    },
+    {
+      "seed": 84008,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 325,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        639404,
+        639368
+      ],
+      "max_move_ms": [
+        7.415,
+        7.698
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.670798375
+    },
+    {
+      "seed": 84008,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 359,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        708833,
+        708772
+      ],
+      "max_move_ms": [
+        7.516,
+        7.964
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.818681208
+    },
+    {
+      "seed": 84009,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 346,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        681656,
+        681678
+      ],
+      "max_move_ms": [
+        7.534,
+        8.091
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.786154625
+    },
+    {
+      "seed": 84009,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 267,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        522518,
+        522471
+      ],
+      "max_move_ms": [
+        7.503,
+        7.189
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.023050583
+    },
+    {
+      "seed": 84010,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 329,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        645665,
+        644781
+      ],
+      "max_move_ms": [
+        7.379,
+        7.736
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.722916333
+    },
+    {
+      "seed": 84010,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 205,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        400012,
+        400132
+      ],
+      "max_move_ms": [
+        8.4,
+        7.71
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.454551083
+    },
+    {
+      "seed": 84011,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 267,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        524041,
+        524061
+      ],
+      "max_move_ms": [
+        115.248,
+        55.333
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.841733084
+    },
+    {
+      "seed": 84011,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 331,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        652451,
+        652323
+      ],
+      "max_move_ms": [
+        22.304,
+        13.183
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.446492833
+    },
+    {
+      "seed": 84012,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 385,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        757465,
+        757717
+      ],
+      "max_move_ms": [
+        7.245,
+        7.584
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.983861958
+    },
+    {
+      "seed": 84012,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 265,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        519722,
+        519731
+      ],
+      "max_move_ms": [
+        7.305,
+        7.623
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.103961958
+    },
+    {
+      "seed": 84013,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 285,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        560463,
+        560973
+      ],
+      "max_move_ms": [
+        7.565,
+        7.58
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.416124958
+    },
+    {
+      "seed": 84013,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 247,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        481729,
+        481284
+      ],
+      "max_move_ms": [
+        7.307,
+        7.504
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.906436417
+    },
+    {
+      "seed": 84014,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 288,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        564556,
+        564541
+      ],
+      "max_move_ms": [
+        7.181,
+        7.21
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.121552792
+    },
+    {
+      "seed": 84014,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 335,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        658996,
+        659562
+      ],
+      "max_move_ms": [
+        8.143,
+        7.521
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.674583042
+    },
+    {
+      "seed": 84015,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 285,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        562306,
+        560616
+      ],
+      "max_move_ms": [
+        8.016,
+        8.136
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.370863375
+    },
+    {
+      "seed": 84015,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 213,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        415509,
+        415503
+      ],
+      "max_move_ms": [
+        8.98,
+        7.661
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.62135075
+    },
+    {
+      "seed": 84016,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 275,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        540846,
+        539735
+      ],
+      "max_move_ms": [
+        11.144,
+        11.873
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.50632225
+    },
+    {
+      "seed": 84016,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 323,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        636257,
+        635426
+      ],
+      "max_move_ms": [
+        7.712,
+        7.828
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.613208
+    },
+    {
+      "seed": 84017,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 279,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        547062,
+        547029
+      ],
+      "max_move_ms": [
+        7.495,
+        8.034
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.235170791
+    },
+    {
+      "seed": 84017,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 277,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        545012,
+        544913
+      ],
+      "max_move_ms": [
+        7.424,
+        7.745
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.273291208
+    },
+    {
+      "seed": 84018,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 305,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        600049,
+        600007
+      ],
+      "max_move_ms": [
+        56.246,
+        50.209
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.524337541
+    },
+    {
+      "seed": 84018,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 341,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        671359,
+        671256
+      ],
+      "max_move_ms": [
+        8.448,
+        8.495
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.782474541
+    },
+    {
+      "seed": 84019,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 307,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        604571,
+        597893
+      ],
+      "max_move_ms": [
+        10.502,
+        8.858
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.718222042
+    },
+    {
+      "seed": 84019,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 264,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        518827,
+        518737
+      ],
+      "max_move_ms": [
+        9.828,
+        12.132
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.144133875
+    },
+    {
+      "seed": 84020,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 286,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        561000,
+        561336
+      ],
+      "max_move_ms": [
+        7.29,
+        7.651
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.399882708
+    },
+    {
+      "seed": 84020,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 186,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        362037,
+        362751
+      ],
+      "max_move_ms": [
+        7.445,
+        7.72
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.189448084
+    },
+    {
+      "seed": 84021,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 237,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        464138,
+        464054
+      ],
+      "max_move_ms": [
+        7.519,
+        7.635
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.810388167
+    },
+    {
+      "seed": 84021,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 358,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        712053,
+        708339
+      ],
+      "max_move_ms": [
+        7.389,
+        8.103
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.873276834
+    },
+    {
+      "seed": 84022,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 370,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        728812,
+        717483
+      ],
+      "max_move_ms": [
+        7.63,
+        7.915
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.859819667
+    },
+    {
+      "seed": 84022,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 459,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        908772,
+        908702
+      ],
+      "max_move_ms": [
+        7.616,
+        8.142
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.643976625
+    },
+    {
+      "seed": 84023,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 276,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        540660,
+        540789
+      ],
+      "max_move_ms": [
+        81.629,
+        58.55
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.412786959
+    },
+    {
+      "seed": 84023,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 307,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        610035,
+        603723
+      ],
+      "max_move_ms": [
+        8.261,
+        7.821
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.4203542909999998
+    },
+    {
+      "seed": 84024,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 265,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        520191,
+        516487
+      ],
+      "max_move_ms": [
+        7.768,
+        7.768
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.083687791
+    },
+    {
+      "seed": 84024,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 350,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        689500,
+        688792
+      ],
+      "max_move_ms": [
+        21.72,
+        15.776
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.110403167
+    },
+    {
+      "seed": 84025,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 405,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        795213,
+        793011
+      ],
+      "max_move_ms": [
+        12.143,
+        12.669
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.484928917
+    },
+    {
+      "seed": 84025,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 278,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        545655,
+        545697
+      ],
+      "max_move_ms": [
+        7.515,
+        7.861
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.2574991669999998
+    },
+    {
+      "seed": 84026,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 421,
+      "causes": [
+        "",
+        "out-of-health"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        829211,
+        825961
+      ],
+      "max_move_ms": [
+        7.326,
+        7.768
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.326020583
+    },
+    {
+      "seed": 84026,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 277,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        541926,
+        543013
+      ],
+      "max_move_ms": [
+        17.365,
+        15.394
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.519256084
+    },
+    {
+      "seed": 84027,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 403,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        781232,
+        793804
+      ],
+      "max_move_ms": [
+        24.381,
+        15.949
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.4351759170000005
+    },
+    {
+      "seed": 84027,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 295,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        574529,
+        572349
+      ],
+      "max_move_ms": [
+        34.672,
+        22.885
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.234201917
+    },
+    {
+      "seed": 84028,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 283,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        560142,
+        556808
+      ],
+      "max_move_ms": [
+        19.034,
+        25.396
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.025716459
+    },
+    {
+      "seed": 84028,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 225,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        440491,
+        440493
+      ],
+      "max_move_ms": [
+        18.773,
+        18.756
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.346365125
+    },
+    {
+      "seed": 84029,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 315,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        621489,
+        619924
+      ],
+      "max_move_ms": [
+        17.37,
+        17.896
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.347453958
+    },
+    {
+      "seed": 84029,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 238,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        463920,
+        464024
+      ],
+      "max_move_ms": [
+        17.245,
+        21.314
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.288439666
+    },
+    {
+      "seed": 84030,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 319,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        626492,
+        626444
+      ],
+      "max_move_ms": [
+        28.437,
+        27.061
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.758120084
+    },
+    {
+      "seed": 84030,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 262,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        514877,
+        513162
+      ],
+      "max_move_ms": [
+        17.733,
+        17.123
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.766739875
+    },
+    {
+      "seed": 84031,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 293,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        575344,
+        575416
+      ],
+      "max_move_ms": [
+        21.372,
+        69.57
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.510485666
+    },
+    {
+      "seed": 84031,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 278,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        545376,
+        545712
+      ],
+      "max_move_ms": [
+        25.43,
+        34.414
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.193999959
+    },
+    {
+      "seed": 84032,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 424,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        837699,
+        837752
+      ],
+      "max_move_ms": [
+        111.299,
+        56.648
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 7.081510125
+    },
+    {
+      "seed": 84032,
+      "swap": true,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 221,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        430832,
+        430678
+      ],
+      "max_move_ms": [
+        89.635,
+        26.519
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.192215209
+    },
+    {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 325,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        637681,
+        638710
+      ],
+      "max_move_ms": [
+        16.441,
+        17.926
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.02144925
+    },
+    {
+      "seed": 84001,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 307,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        602142,
+        603212
+      ],
+      "max_move_ms": [
+        35.803,
+        82.039
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.299962416
+    },
+    {
+      "seed": 84002,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 403,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        795990,
+        795552
+      ],
+      "max_move_ms": [
+        57.739,
+        180.267
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.205422875
+    },
+    {
+      "seed": 84002,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 328,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        645337,
+        645246
+      ],
+      "max_move_ms": [
+        10.725,
+        9.852
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.941049125
+    },
+    {
+      "seed": 84003,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 340,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        668379,
+        668337
+      ],
+      "max_move_ms": [
+        9.032,
+        9.389
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.033648458
+    },
+    {
+      "seed": 84003,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 377,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        742011,
+        741984
+      ],
+      "max_move_ms": [
+        7.548,
+        7.322
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.151401708
+    },
+    {
+      "seed": 84004,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 323,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        636834,
+        636826
+      ],
+      "max_move_ms": [
+        7.163,
+        7.105
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.587120167
+    },
+    {
+      "seed": 84004,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 383,
+      "causes": [
+        "head-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        755524,
+        756545
+      ],
+      "max_move_ms": [
+        13.166,
+        15.265
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.737642375
+    },
+    {
+      "seed": 84005,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 269,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        527719,
+        527738
+      ],
+      "max_move_ms": [
+        7.377,
+        7.198
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.1557215
+    },
+    {
+      "seed": 84005,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 231,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        452606,
+        452019
+      ],
+      "max_move_ms": [
+        8.257,
+        9.488
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.818587
+    },
+    {
+      "seed": 84006,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 302,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        590129,
+        590178
+      ],
+      "max_move_ms": [
+        7.303,
+        7.391
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.390780417
+    },
+    {
+      "seed": 84006,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 286,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        560933,
+        560960
+      ],
+      "max_move_ms": [
+        7.95,
+        7.427
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.510272375
+    },
+    {
+      "seed": 84007,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 408,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        801773,
+        801783
+      ],
+      "max_move_ms": [
+        7.136,
+        7.486
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.570666417
+    },
+    {
+      "seed": 84007,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 409,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        807758,
+        808524
+      ],
+      "max_move_ms": [
+        7.276,
+        7.117
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.460262875
+    },
+    {
+      "seed": 84008,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        7.326,
+        7.239
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.238247584
+    },
+    {
+      "seed": 84008,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 339,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        667628,
+        667310
+      ],
+      "max_move_ms": [
+        124.326,
+        47.983
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.431834541
+    },
+    {
+      "seed": 84009,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 382,
+      "causes": [
+        "head-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        754175,
+        760035
+      ],
+      "max_move_ms": [
+        25.486,
+        14.258
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.324854958
+    },
+    {
+      "seed": 84009,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 446,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        877120,
+        877137
+      ],
+      "max_move_ms": [
+        7.608,
+        7.675
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.774133417
+    },
+    {
+      "seed": 84010,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 449,
+      "causes": [
+        "",
+        "out-of-health"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        888780,
+        888665
+      ],
+      "max_move_ms": [
+        7.319,
+        7.411
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.95613475
+    },
+    {
+      "seed": 84010,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 385,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        757953,
+        757909
+      ],
+      "max_move_ms": [
+        7.131,
+        7.341
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.256680708
+    },
+    {
+      "seed": 84011,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 404,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        794947,
+        794976
+      ],
+      "max_move_ms": [
+        7.058,
+        7.22
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.429781791
+    },
+    {
+      "seed": 84011,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 463,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        915002,
+        914779
+      ],
+      "max_move_ms": [
+        7.291,
+        7.655
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.038349084
+    },
+    {
+      "seed": 84012,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 497,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        979430,
+        979406
+      ],
+      "max_move_ms": [
+        11.275,
+        10.662
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.962252709
+    },
+    {
+      "seed": 84012,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        999331,
+        1000000
+      ],
+      "max_move_ms": [
+        7.708,
+        7.506
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.585288125
+    },
+    {
+      "seed": 84013,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        63.325,
+        73.612
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.633119583
+    },
+    {
+      "seed": 84013,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 454,
+      "causes": [
+        "out-of-health",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        883189,
+        883135
+      ],
+      "max_move_ms": [
+        7.946,
+        20.37
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.765365375
+    },
+    {
+      "seed": 84014,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 369,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        726191,
+        725908
+      ],
+      "max_move_ms": [
+        10.853,
+        11.911
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.435973916
+    },
+    {
+      "seed": 84014,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 383,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        755167,
+        755213
+      ],
+      "max_move_ms": [
+        8.872,
+        8.374
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.423189
+    },
+    {
+      "seed": 84015,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 322,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        633966,
+        633887
+      ],
+      "max_move_ms": [
+        7.643,
+        7.483
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.7456294999999997
+    },
+    {
+      "seed": 84015,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 341,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        670916,
+        668412
+      ],
+      "max_move_ms": [
+        7.424,
+        7.385
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.131879958
+    },
+    {
+      "seed": 84016,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 391,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        772755,
+        769750
+      ],
+      "max_move_ms": [
+        7.361,
+        7.458
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.373478625
+    },
+    {
+      "seed": 84016,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 419,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        828474,
+        828498
+      ],
+      "max_move_ms": [
+        7.288,
+        7.565
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.789897625
+    },
+    {
+      "seed": 84017,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        997277,
+        995285
+      ],
+      "max_move_ms": [
+        13.297,
+        109.66
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.531852917
+    },
+    {
+      "seed": 84017,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 389,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        766974,
+        766552
+      ],
+      "max_move_ms": [
+        7.63,
+        7.563
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.363823916
+    },
+    {
+      "seed": 84018,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 422,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        833123,
+        832869
+      ],
+      "max_move_ms": [
+        8.421,
+        8.572
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.839443083
+    },
+    {
+      "seed": 84018,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 402,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        792803,
+        792900
+      ],
+      "max_move_ms": [
+        23.912,
+        32.876
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.052923
+    },
+    {
+      "seed": 84019,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 380,
+      "causes": [
+        "",
+        "snake-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        749451,
+        749499
+      ],
+      "max_move_ms": [
+        8.55,
+        8.769
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.417819541
+    },
+    {
+      "seed": 84019,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 455,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        897368,
+        896064
+      ],
+      "max_move_ms": [
+        7.446,
+        7.384
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.838454083
+    },
+    {
+      "seed": 84020,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 394,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        775120,
+        775050
+      ],
+      "max_move_ms": [
+        16.535,
+        15.29
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.239548458
+    },
+    {
+      "seed": 84020,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 438,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        864179,
+        863838
+      ],
+      "max_move_ms": [
+        17.931,
+        21.034
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 7.883950583
+    },
+    {
+      "seed": 84021,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 266,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        521073,
+        521049
+      ],
+      "max_move_ms": [
+        16.932,
+        16.651
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.972999167
+    },
+    {
+      "seed": 84021,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 329,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        646076,
+        637916
+      ],
+      "max_move_ms": [
+        19.774,
+        17.075
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.150201458
+    },
+    {
+      "seed": 84022,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 255,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        498448,
+        498284
+      ],
+      "max_move_ms": [
+        15.044,
+        18.628
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.777074125
+    },
+    {
+      "seed": 84022,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 293,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        573800,
+        573839
+      ],
+      "max_move_ms": [
+        17.535,
+        16.061
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.481179959
+    },
+    {
+      "seed": 84023,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 315,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        615777,
+        615126
+      ],
+      "max_move_ms": [
+        25.86,
+        30.292
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.053553083
+    },
+    {
+      "seed": 84023,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 135,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        257082,
+        257519
+      ],
+      "max_move_ms": [
+        20.531,
+        14.923
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.506849166
+    },
+    {
+      "seed": 84024,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 267,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        523005,
+        523037
+      ],
+      "max_move_ms": [
+        21.099,
+        44.547
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.14799925
+    },
+    {
+      "seed": 84024,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 293,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        584008,
+        576985
+      ],
+      "max_move_ms": [
+        24.581,
+        33.85
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.686972083
+    },
+    {
+      "seed": 84025,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 429,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        847618,
+        847599
+      ],
+      "max_move_ms": [
+        181.468,
+        21.224
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 7.9211993750000005
+    },
+    {
+      "seed": 84025,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 215,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        419096,
+        419004
+      ],
+      "max_move_ms": [
+        24.676,
+        17.327
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.227636834
+    },
+    {
+      "seed": 84026,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        56.656,
+        60.196
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 8.915440583
+    },
+    {
+      "seed": 84026,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 374,
+      "causes": [
+        "head-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        732852,
+        732790
+      ],
+      "max_move_ms": [
+        16.699,
+        16.684
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.562909834
+    },
+    {
+      "seed": 84027,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 357,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        704556,
+        704340
+      ],
+      "max_move_ms": [
+        21.51,
+        28.297
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.144107625
+    },
+    {
+      "seed": 84027,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 251,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        488007,
+        489382
+      ],
+      "max_move_ms": [
+        18.529,
+        15.613
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.454687709
+    },
+    {
+      "seed": 84028,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 320,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        624968,
+        625034
+      ],
+      "max_move_ms": [
+        60.503,
+        130.141
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.935963041
+    },
+    {
+      "seed": 84028,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 473,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        938152,
+        934463
+      ],
+      "max_move_ms": [
+        14.674,
+        12.627
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 7.498678375
+    },
+    {
+      "seed": 84029,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 382,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        751815,
+        751661
+      ],
+      "max_move_ms": [
+        48.902,
+        40.769
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 7.923527708
+    },
+    {
+      "seed": 84029,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 451,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        896544,
+        890113
+      ],
+      "max_move_ms": [
+        51.497,
+        52.881
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.301646875
+    },
+    {
+      "seed": 84030,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 189,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        366188,
+        366254
+      ],
+      "max_move_ms": [
+        9.687,
+        9.834
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.507921959
+    },
+    {
+      "seed": 84030,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 425,
+      "causes": [
+        "out-of-health",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        838102,
+        838218
+      ],
+      "max_move_ms": [
+        9.584,
+        9.249
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.116031959
+    },
+    {
+      "seed": 84031,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 470,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        930238,
+        934107
+      ],
+      "max_move_ms": [
+        9.871,
+        9.415
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.414364084
+    },
+    {
+      "seed": 84031,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 306,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        601895,
+        601928
+      ],
+      "max_move_ms": [
+        8.689,
+        8.83
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.6640050410000002
+    },
+    {
+      "seed": 84032,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 405,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        797795,
+        795480
+      ],
+      "max_move_ms": [
+        11.739,
+        11.905
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.794929334
+    },
+    {
+      "seed": 84032,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        9.345,
+        9.441
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.987779916
+    }
+  ],
+  "uncertainty": "Percentile bootstrap over seed pairs, 10000 resamples; may degenerate at 0/1. Hoeffding bounds are conservative for independent bounded seed-pair scores. Both are descriptive on training/validation. Intervals do not cover opponent-family selection or domain shift to course references.",
+  "timing": "In-process sequential choices; observed >500ms are diagnostics, not simulated HTTP timeouts.",
+  "strength_gate_passed": true
+}

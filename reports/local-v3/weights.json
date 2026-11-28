@@ -1,0 +1,9 @@
+{
+  "space": 2,
+  "territory": 3,
+  "length": 54,
+  "food": 12,
+  "mobility": 12,
+  "trap": 90,
+  "temporal": true
+}

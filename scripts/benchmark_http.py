@@ -31,7 +31,7 @@ with socket.socket() as s:
     port = s.getsockname()[1]
 if not 1 <= a.search_budget_ms <= 350:
     raise SystemExit('--search-budget-ms must be between 1 and 350')
-env = {**os.environ, 'PORT': str(port), 'GOMAXPROCS': '1', 'POLICY': 'search',
+env = {**os.environ, 'HOST': '127.0.0.1', 'PORT': str(port), 'GOMAXPROCS': '1', 'POLICY': 'search',
        'SEARCH_BUDGET_MS': str(a.search_budget_ms)}
 env.pop('WEIGHTS_FILE', None)
 if a.weights:
@@ -79,6 +79,8 @@ try:
     pct = lambda q: ordered[max(0, math.ceil(q * len(ordered)) - 1)]
     report = {'platform': platform.platform(), 'cpu_affinity': affinity, 'gomaxprocs': 1,
               'search_budget_ms': a.search_budget_ms,
+              'weights_sha256': hashlib.sha256(Path(a.weights).read_bytes()).hexdigest() if a.weights else None,
+              'weights': json.loads(Path(a.weights).read_text()) if a.weights else 'compiled defaults',
               'binary_sha256': hashlib.sha256(Path(a.binary).read_bytes()).hexdigest(),
               'requests_sha256': hashlib.sha256(Path(a.requests).read_bytes()).hexdigest(),
               'count': a.count, 'p50_ms': pct(.50), 'p95_ms': pct(.95), 'p99_ms': pct(.99),

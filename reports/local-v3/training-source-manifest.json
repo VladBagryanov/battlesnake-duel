@@ -1,0 +1,22 @@
+{
+  "go.mod": "6a2b388eda8394743cf1e457b47779477e0c9d97ece6313e628660cc5e725196",
+  "go.sum": "156dcf585047ca88af837022e0d5fd7a2e2bbd255744c9ae1a6a14cb7b17c5a5",
+  "internal/bot/baseline.go": "2557cd3734131d9feb95fc0b20a435c88f25023dc849dfb74dc6b9324fc3d2da",
+  "internal/bot/eval.go": "1e089d7c33fed0c4d35d8d01a6052737420acb5f459c2bb037744370b72711b0",
+  "internal/bot/eval_test.go": "703e144169e8fff404cf5b7b2c55c96297ed15880aa6dbb49247a0b93d965af4",
+  "internal/bot/search.go": "5e2ff0a93b9b42ba9424763f0e57523f0fc92b8418f4fee064318ca8e8deffe7",
+  "internal/bot/search_test.go": "2d2727b34c485d4e792020117b53ae3ad9b7a3a9839d736bf3c83feeadb0dca2",
+  "internal/game/game.go": "61b757fae6826932c2c10395cc0951350fb223f4ce381311aecf19d70b75ca64",
+  "internal/game/game_test.go": "30219933ebe200dc7d9d20ac573dd959fa520438ab075eba7a21aa158af3efbd",
+  "internal/match/duel.go": "6ac9c2663a4b2ecee4772c072f177ef253557c27edc5c6fcbdef8cc70fa0c496",
+  "internal/match/duel_test.go": "46984b936dcdb0cd868002f5ca5f389bd3dc13422d9c5eeb8ddf4d79e1a31466",
+  "internal/match/match.go": "db8de7f8bede3cf3a07b8a6c2ffe1beb8a23e1ba137cd55903feca4635c79ec2",
+  "internal/match/match_test.go": "9d43efa786798f00d0197cf3aaaff8a2730592f36637696af0618b3ba98ab29b",
+  "internal/server/server.go": "f02892776dda321d289e6da65d41e9f3e9c03eda6583807eb160f02a207b4da0",
+  "internal/server/server_test.go": "20551918c839509e4341e2424419b4bd174453de1a72a89d3e062904d9e0e236",
+  "cmd/analyze/main.go": "7cefd93bb905aeb19e9841710d0ca50d2114de1fa8ba4d09cad2e7b7b70557e4",
+  "cmd/arena/main.go": "bbd4c93441cb3f9c4b35526c004edabda26745578973c2b969212183d5d0012b",
+  "cmd/league/main.go": "6a30e08a8fbd6a6d33a26814e4a42219f7982f37119120e83efec72f523f3ad6",
+  "cmd/league/main_test.go": "3afc25ece261709e2d9cafda6402585472a43a245b2c27c76f2a16f9b5bd36a7",
+  "cmd/snake/main.go": "06514258962cd7d0558e2087a7feae3a8aeda272279b9191ba728195cfea764c"
+}

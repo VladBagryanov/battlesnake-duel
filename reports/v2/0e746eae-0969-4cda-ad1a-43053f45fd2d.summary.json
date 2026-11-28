@@ -1,0 +1,45 @@
+{
+  "id": "0e746eae-0969-4cda-ad1a-43053f45fd2d",
+  "url": "https://arena.battlesnake.com/games/0e746eae-0969-4cda-ad1a-43053f45fd2d",
+  "status": "complete",
+  "turn": 444,
+  "snakes": [
+    {
+      "ID": "23598846-3537-4666-a8d9-5cac10df9f91",
+      "Name": "Bagryanov Duel Test J",
+      "Health": 82,
+      "Death": {
+        "Cause": "self-collision",
+        "EliminatedBy": "23598846-3537-4666-a8d9-5cac10df9f91",
+        "Turn": 444
+      },
+      "Latency": "73",
+      "Error": "",
+      "moves": 444,
+      "errors": 1,
+      "over_500ms": 1,
+      "p95_ms": 305.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    },
+    {
+      "ID": "ce96a52f-d311-40a8-b5d1-419cf45b9381",
+      "Name": "journeyman",
+      "Health": 64,
+      "Death": null,
+      "Latency": "28",
+      "Error": "",
+      "moves": 444,
+      "errors": 3,
+      "over_500ms": 3,
+      "p95_ms": 199.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    }
+  ],
+  "winner": "journeyman"
+}

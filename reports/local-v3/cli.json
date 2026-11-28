@@ -1,0 +1,12 @@
+{
+  "engine": "BattlesnakeOfficial/rules CLI v1.2.3",
+  "seed": 87001,
+  "timeout_ms": 500,
+  "search_budget_ms": 350,
+  "opponent": "frozen one-ply v2 baseline",
+  "turns": 28,
+  "winner": "Duelist",
+  "http_errors_or_timeouts_in_log": 0,
+  "bind": "127.0.0.1",
+  "binary_sha256": "8676d70907a2d6cdcdd4b8947eac0fbd16a1bf173cf9eabec8021ccd9ae347f1"
+}

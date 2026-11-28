@@ -1,0 +1,96 @@
+{
+  "train_seeds": [
+    82001,
+    82002,
+    82003,
+    82004
+  ],
+  "validation_seeds": [
+    83001,
+    83002,
+    83003,
+    83004,
+    83005,
+    83006,
+    83007,
+    83008
+  ],
+  "test_seeds": [
+    84001,
+    84002,
+    84003,
+    84004,
+    84005,
+    84006,
+    84007,
+    84008,
+    84009,
+    84010,
+    84011,
+    84012,
+    84013,
+    84014,
+    84015,
+    84016,
+    84017,
+    84018,
+    84019,
+    84020,
+    84021,
+    84022,
+    84023,
+    84024,
+    84025,
+    84026,
+    84027,
+    84028,
+    84029,
+    84030,
+    84031,
+    84032
+  ],
+  "mutation_seed": 20261128,
+  "archive": [
+    {
+      "name": "published-v2",
+      "weights": {
+        "space": 2,
+        "territory": 3,
+        "length": 18,
+        "food": 5,
+        "mobility": 12,
+        "trap": 90
+      }
+    },
+    {
+      "name": "balanced-v2",
+      "weights": {
+        "space": 2,
+        "territory": 6,
+        "length": 36,
+        "food": 8,
+        "mobility": 12,
+        "trap": 90
+      }
+    },
+    {
+      "name": "space-v2",
+      "weights": {
+        "space": 8,
+        "territory": 3,
+        "length": 18,
+        "food": 5,
+        "mobility": 12,
+        "trap": 150
+      }
+    }
+  ],
+  "nodes": 2000,
+  "max_turns": 500,
+  "workers": 2,
+  "generations": 2,
+  "minutes": 45.0,
+  "binary_sha256": "893960afaf6cc40f9169791245810c9300638157ae75ffc92694c3a4524ade9f",
+  "selection": "Mean score (win=1, draw=.5) across opponents; ties retain earlier candidate. Top three and original v2 enter validation against three frozen styles. Final seeds are never used here. At most 20 unique training candidates.",
+  "scope": "Handcrafted search evaluation tuning, not neural RL. No course references used."
+}

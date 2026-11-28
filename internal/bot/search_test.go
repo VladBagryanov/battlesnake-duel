@@ -33,6 +33,7 @@ func TestLateGameSearchRegression(t *testing.T) {
 				t.Fatal(err)
 			}
 			cfg := DefaultConfig()
+			cfg.Weights = PublishedWeights()
 			cfg.MaxNodes = 100000
 			move, stats := Choose(s, cfg)
 			if move != tc.move || stats.Depth < tc.depth {

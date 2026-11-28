@@ -1,0 +1,33 @@
+INFO 04:31:20.797456 Snake ID: be3f0672-6dc8-47bc-bf3d-454c16c9453c URL: http://127.0.0.1:18080, Name: "Duelist"
+INFO 04:31:20.798290 Snake ID: 257da2e7-914d-4157-9558-83365d9786bc URL: http://127.0.0.1:18081, Name: "LocalBaseline"
+INFO 04:31:20.799148 Ruleset: standard, Seed: 87001
+INFO 04:31:20.799162 Turn: 0, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:21.150402 Turn: 1, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:21.501033 Turn: 2, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:21.851539 Turn: 3, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:22.202062 Turn: 4, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:22.552652 Turn: 5, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:22.903228 Turn: 6, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:23.253525 Turn: 7, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:23.604184 Turn: 8, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:23.954646 Turn: 9, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:24.305168 Turn: 10, Snakes Alive: [Duelist, LocalBaseline], Food: 2, Hazards: 0
+INFO 04:31:24.655724 Turn: 11, Snakes Alive: [Duelist, LocalBaseline], Food: 2, Hazards: 0
+INFO 04:31:25.006317 Turn: 12, Snakes Alive: [Duelist, LocalBaseline], Food: 2, Hazards: 0
+INFO 04:31:25.356850 Turn: 13, Snakes Alive: [Duelist, LocalBaseline], Food: 2, Hazards: 0
+INFO 04:31:25.707293 Turn: 14, Snakes Alive: [Duelist, LocalBaseline], Food: 2, Hazards: 0
+INFO 04:31:26.057987 Turn: 15, Snakes Alive: [Duelist, LocalBaseline], Food: 2, Hazards: 0
+INFO 04:31:26.408589 Turn: 16, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:26.759409 Turn: 17, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:27.109850 Turn: 18, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:27.460261 Turn: 19, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:27.810676 Turn: 20, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.161003 Turn: 21, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.164812 Turn: 22, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.165790 Turn: 23, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.166378 Turn: 24, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.166742 Turn: 25, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.167023 Turn: 26, Snakes Alive: [Duelist, LocalBaseline], Food: 3, Hazards: 0
+INFO 04:31:28.167259 Turn: 27, Snakes Alive: [Duelist], Food: 3, Hazards: 0
+INFO 04:31:28.167674 Game completed after 28 turns. Duelist was the winner.
+INFO 04:31:28.168083 Wrote 30 lines to output file: artifacts/cli/game.json

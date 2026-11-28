@@ -1,0 +1,12 @@
+{
+  "stage": "smoke",
+  "nodes": 400,
+  "move_ms": 0,
+  "max_turns": 40,
+  "players": [
+    {"name": "published-v2", "weights": {"space": 2, "territory": 3, "length": 18, "food": 5, "mobility": 12, "trap": 90}},
+    {"name": "temporal-growth", "weights": {"temporal": true, "space": 2, "territory": 3, "length": 54, "food": 12, "mobility": 12, "trap": 90}}
+  ],
+  "pairs": [["temporal-growth", "published-v2"]],
+  "seeds": [89001, 89002]
+}

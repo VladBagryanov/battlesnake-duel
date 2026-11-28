@@ -1,0 +1,149 @@
+[
+  {
+    "name": "c00",
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 90
+    },
+    "stage": "validation",
+    "score": 0.4791666666666667,
+    "opponents": {
+      "published-v2": {
+        "wins": 8,
+        "draws": 0,
+        "losses": 8,
+        "games": 16,
+        "score": 0.5
+      },
+      "balanced-v2": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 6,
+        "games": 16,
+        "score": 0.625
+      },
+      "space-v2": {
+        "wins": 4,
+        "draws": 2,
+        "losses": 10,
+        "games": 16,
+        "score": 0.3125
+      }
+    }
+  },
+  {
+    "name": "c04",
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 54,
+      "food": 12,
+      "mobility": 12,
+      "trap": 90,
+      "temporal": true
+    },
+    "stage": "validation",
+    "score": 0.9166666666666666,
+    "opponents": {
+      "published-v2": {
+        "wins": 14,
+        "draws": 0,
+        "losses": 2,
+        "games": 16,
+        "score": 0.875
+      },
+      "balanced-v2": {
+        "wins": 15,
+        "draws": 0,
+        "losses": 1,
+        "games": 16,
+        "score": 0.9375
+      },
+      "space-v2": {
+        "wins": 15,
+        "draws": 0,
+        "losses": 1,
+        "games": 16,
+        "score": 0.9375
+      }
+    }
+  },
+  {
+    "name": "c05",
+    "weights": {
+      "space": 8,
+      "territory": 3,
+      "length": 18,
+      "food": 5,
+      "mobility": 12,
+      "trap": 150,
+      "temporal": true
+    },
+    "stage": "validation",
+    "score": 0.7916666666666666,
+    "opponents": {
+      "published-v2": {
+        "wins": 13,
+        "draws": 0,
+        "losses": 3,
+        "games": 16,
+        "score": 0.8125
+      },
+      "balanced-v2": {
+        "wins": 14,
+        "draws": 1,
+        "losses": 1,
+        "games": 16,
+        "score": 0.90625
+      },
+      "space-v2": {
+        "wins": 10,
+        "draws": 1,
+        "losses": 5,
+        "games": 16,
+        "score": 0.65625
+      }
+    }
+  },
+  {
+    "name": "c10",
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 54,
+      "food": 12,
+      "mobility": 12,
+      "trap": 59.8965,
+      "temporal": true
+    },
+    "stage": "validation",
+    "score": 0.9166666666666666,
+    "opponents": {
+      "published-v2": {
+        "wins": 14,
+        "draws": 0,
+        "losses": 2,
+        "games": 16,
+        "score": 0.875
+      },
+      "balanced-v2": {
+        "wins": 15,
+        "draws": 0,
+        "losses": 1,
+        "games": 16,
+        "score": 0.9375
+      },
+      "space-v2": {
+        "wins": 15,
+        "draws": 0,
+        "losses": 1,
+        "games": 16,
+        "score": 0.9375
+      }
+    }
+  }
+]

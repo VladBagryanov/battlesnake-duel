@@ -22,7 +22,7 @@ type Options struct {
 func Handler(opts Options) http.Handler {
 	mux := http.NewServeMux()
 	mux.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
-		writeJSON(w, map[string]string{"apiversion": "1", "color": "#426b85", "head": "default", "tail": "default", "version": "1.0.0"})
+		writeJSON(w, map[string]string{"apiversion": "1", "color": "#426b85", "head": "default", "tail": "default", "version": "1.1.0"})
 	})
 	for _, p := range []string{"/start", "/end"} {
 		mux.HandleFunc("POST "+p, func(w http.ResponseWriter, r *http.Request) { writeJSON(w, map[string]string{}) })

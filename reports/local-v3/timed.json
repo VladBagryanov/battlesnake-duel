@@ -1,0 +1,151 @@
+{
+  "manifests": [
+    {
+      "binary_sha256": "893960afaf6cc40f9169791245810c9300638157ae75ffc92694c3a4524ade9f",
+      "board": "Standard 11x11; minimumFood=1; foodSpawnChance=15",
+      "engine": "BattlesnakeOfficial/rules v1.2.3",
+      "expected_games": 2,
+      "go": "go1.27.4",
+      "gomaxprocs": 1,
+      "plan": {
+        "stage": "wall-time-check",
+        "nodes": 0,
+        "move_ms": 350,
+        "max_turns": 500,
+        "players": [
+          {
+            "name": "finalist",
+            "weights": {
+              "temporal": true,
+              "space": 2,
+              "territory": 3,
+              "length": 54,
+              "food": 12,
+              "mobility": 12,
+              "trap": 90
+            }
+          },
+          {
+            "name": "published-v2",
+            "weights": {
+              "space": 2,
+              "territory": 3,
+              "length": 18,
+              "food": 5,
+              "mobility": 12,
+              "trap": 90
+            }
+          }
+        ],
+        "pairs": [
+          [
+            "finalist",
+            "published-v2"
+          ]
+        ],
+        "seeds": [
+          86001
+        ]
+      },
+      "platform": "darwin/arm64",
+      "results_sha256": "d5834eceefdaec4e2bf197f206560937ad20f557ba32d4413f929bbf6f1a2fff"
+    }
+  ],
+  "summary": [
+    {
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "games": 2,
+      "seed_pairs": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 1,
+      "turn_limit_draws": 1,
+      "score": 0.75,
+      "paired_bootstrap_95": [
+        0.75,
+        0.75
+      ],
+      "seed_hoeffding_95": [
+        0,
+        1
+      ],
+      "deaths": [
+        {},
+        {
+          "snake-self-collision": 1
+        }
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "max_move_ms": [
+        377.901,
+        443.077
+      ]
+    }
+  ],
+  "results": [
+    {
+      "seed": 86001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 326,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        37430751,
+        44635423
+      ],
+      "max_move_ms": [
+        377.901,
+        431.551
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 218.619599917
+    },
+    {
+      "seed": 86001,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        55808436,
+        75707390
+      ],
+      "max_move_ms": [
+        355.729,
+        443.077
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 350.209762459
+    }
+  ],
+  "uncertainty": "Percentile bootstrap over seed pairs, 10000 resamples; may degenerate at 0/1. Hoeffding bounds are conservative for independent bounded seed-pair scores. Both are descriptive on training/validation. Intervals do not cover opponent-family selection or domain shift to course references.",
+  "timing": "In-process sequential choices; observed >500ms are diagnostics, not simulated HTTP timeouts."
+}

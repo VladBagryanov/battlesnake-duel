@@ -1,0 +1,15 @@
+{
+  "source_tree": "76da77b683d6510a1c7d2594d568de00baf3f01a",
+  "base_commit": "295704a446636fda7b8ed82df21ee5bcd2cb9a9e",
+  "go": "go version go1.27.4 darwin/arm64",
+  "offline": true,
+  "source": "fresh git archive of staged tree",
+  "dependencies": "existing local module/toolchain cache; no network access",
+  "tests": "pass",
+  "vet": "pass",
+  "byte_identical_binaries": {
+    "snake": "8676d70907a2d6cdcdd4b8947eac0fbd16a1bf173cf9eabec8021ccd9ae347f1",
+    "league": "afebb71cef3126da7b18f62f96c35a12ba0f88a706672fb1f4f938befbaad73f",
+    "arena": "cc29c133d30abe6e4e6abe43cb01daa86bd14e814e90ede4ceadfa98fdb07b53"
+  }
+}

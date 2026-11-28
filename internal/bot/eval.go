@@ -8,6 +8,7 @@ import (
 const Win = 1000000.0
 
 type Weights struct {
+	Temporal  bool    `json:"temporal,omitempty"`
 	Space     float64 `json:"space"`
 	Territory float64 `json:"territory"`
 	Length    float64 `json:"length"`
@@ -17,6 +18,11 @@ type Weights struct {
 }
 
 func DefaultWeights() Weights {
+	return Weights{Temporal: true, Space: 2, Territory: 3, Length: 54, Food: 12, Mobility: 12, Trap: 90}
+}
+
+// PublishedWeights freezes the v2 evaluator for baseline comparisons.
+func PublishedWeights() Weights {
 	return Weights{Space: 2, Territory: 3, Length: 18, Food: 5, Mobility: 12, Trap: 90}
 }
 func (w Weights) Valid() bool {
@@ -36,16 +42,28 @@ type Features struct {
 }
 
 func FeaturesOf(s *game.State) Features {
+	return FeaturesWithMode(s, false)
+}
+
+// FeaturesWithMode optionally admits existing body cells at their earliest
+// release time without growth. It does not prove that a snake can survive:
+// future heads, growth, and paths that revisit a cell are not modelled here.
+func FeaturesWithMode(s *game.State, temporal bool) Features {
 	f := Features{FoodDistance: [2]int{999, 999}}
-	var blocked [game.MaxCells]bool
+	// Earliest release assuming no future growth; max handles stacked segments.
+	var release [game.MaxCells]int16
 	for i := range s.Snakes {
 		sn := &s.Snakes[i]
 		if !sn.Alive {
 			continue
 		}
-		for j := 0; j < sn.Length-1; j++ {
+		for j := 0; j < sn.Length; j++ {
 			if sn.Body[j] >= 0 {
-				blocked[sn.Body[j]] = true
+				if temporal {
+					release[sn.Body[j]] = max(release[sn.Body[j]], int16(sn.Length-j))
+				} else if j < sn.Length-1 {
+					release[sn.Body[j]] = game.MaxCells + 1
+				}
 			}
 		}
 	}
@@ -70,7 +88,7 @@ func FeaturesOf(s *game.State) Features {
 			}
 			for _, m := range game.Moves {
 				n := s.Next(c, m)
-				if n < 0 || blocked[n] || dist[i][n] >= 0 {
+				if n < 0 || dist[i][n] >= 0 || dist[i][c]+1 < release[n] {
 					continue
 				}
 				dist[i][n] = dist[i][c] + 1
@@ -80,7 +98,7 @@ func FeaturesOf(s *game.State) Features {
 		}
 		for _, m := range game.Moves {
 			n := s.Next(head, m)
-			if n >= 0 && !blocked[n] {
+			if n >= 0 && release[n] <= 1 {
 				f.Mobility[i]++
 			}
 		}
@@ -112,12 +130,13 @@ func Evaluate(s *game.State, w Weights) float64 {
 	if v, ok := Terminal(s); ok {
 		return v
 	}
-	f := FeaturesOf(s)
+	f := FeaturesWithMode(s, w.Temporal)
 	var score [2]float64
 	for i := range s.Snakes {
 		sn := &s.Snakes[i]
-		// Space is heuristic, not proof of a traversable path. Tail movement and
-		// bottlenecks are resolved by search; large inaccessible pockets are penalized.
+		// Reachability allows a body cell once its current segment could have
+		// vacated it. Future growth and newly occupied cells are still handled
+		// only by search, so this is a heuristic rather than a survival proof.
 		deficit := max(0, sn.Length-f.Space[i])
 		d := f.FoodDistance[i]
 		food := 0.0

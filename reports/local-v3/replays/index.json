@@ -1,0 +1,354 @@
+[
+  {
+    "file": "published-v2-84001-swap0.jsonl.gz",
+    "sha256": "0a4f8d5221e3bc9b26db798582ebaf8264c2639a76aa38f1b0ce2a16a5a7202f",
+    "result": {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 1,
+      "turns": 285,
+      "causes": [
+        "",
+        "head-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        559193,
+        559220
+      ],
+      "max_move_ms": [
+        8.892,
+        7.707
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.28451725
+    }
+  },
+  {
+    "file": "published-v2-84001-swap1.jsonl.gz",
+    "sha256": "461b8d08cbf8ec3f1d672c0771cd0650ff17eead525b432c4ceab4cb5b9d0f44",
+    "result": {
+      "seed": 84001,
+      "swap": true,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": -1,
+      "turns": 334,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        657519,
+        657721
+      ],
+      "max_move_ms": [
+        7.659,
+        7.597
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.635791375
+    }
+  },
+  {
+    "file": "published-v2-84026-swap0.jsonl.gz",
+    "sha256": "c439721f7536db7c0b6e68d41720da9c9fb523604b042e5d9c193f6f6d241f88",
+    "result": {
+      "seed": 84026,
+      "swap": false,
+      "players": [
+        "finalist",
+        "published-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        11.829,
+        12.411
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.8862025
+    }
+  },
+  {
+    "file": "balanced-v2-84001-swap0.jsonl.gz",
+    "sha256": "0b9833e4e4aafcc2f26d4a4bf270edd5ebda3deec6b896e3835ec09063fdbd0b",
+    "result": {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 1,
+      "turns": 239,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        472129,
+        467585
+      ],
+      "max_move_ms": [
+        9.324,
+        7.813
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 2.883302333
+    }
+  },
+  {
+    "file": "balanced-v2-84009-swap1.jsonl.gz",
+    "sha256": "65c406d826721dcfccf744fa1f4c05890f49f84202eb87edefc0845cd94f3b51",
+    "result": {
+      "seed": 84009,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": -1,
+      "turns": 349,
+      "causes": [
+        "snake-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        687742,
+        687823
+      ],
+      "max_move_ms": [
+        7.54,
+        7.282
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.775573333
+    }
+  },
+  {
+    "file": "balanced-v2-84002-swap1.jsonl.gz",
+    "sha256": "8d31067ef8aa1150b892981fdb9f5dc7d6817a548a93046927d4efbf1c061290",
+    "result": {
+      "seed": 84002,
+      "swap": true,
+      "players": [
+        "finalist",
+        "balanced-v2"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        30.505,
+        26.244
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 6.759593292
+    }
+  },
+  {
+    "file": "space-v2-84001-swap0.jsonl.gz",
+    "sha256": "04e94a4566b97b352b7eabf23c086b84322122a3f85a045799db6d67900dcc21",
+    "result": {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": 1,
+      "turns": 297,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        581856,
+        582125
+      ],
+      "max_move_ms": [
+        7.256,
+        7.534
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.389456833
+    }
+  },
+  {
+    "file": "space-v2-84003-swap0.jsonl.gz",
+    "sha256": "6db2322c63183c6d86e7df64fa507c61cf5be31e63f2d82af5e33ad7428c18fd",
+    "result": {
+      "seed": 84003,
+      "swap": false,
+      "players": [
+        "finalist",
+        "space-v2"
+      ],
+      "outcome": -1,
+      "turns": 287,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        563030,
+        563123
+      ],
+      "max_move_ms": [
+        214.331,
+        19.633
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.824728833
+    }
+  },
+  {
+    "file": "temporal-space-84002-swap1.jsonl.gz",
+    "sha256": "7ea96d6e0d1b8493952daa877fc7b1ed32134ba0d6831e59aa946cfe57f66d01",
+    "result": {
+      "seed": 84002,
+      "swap": true,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 1,
+      "turns": 328,
+      "causes": [
+        "",
+        "snake-self-collision"
+      ],
+      "turn_limit": false,
+      "nodes": [
+        645337,
+        645246
+      ],
+      "max_move_ms": [
+        10.725,
+        9.852
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 3.941049125
+    }
+  },
+  {
+    "file": "temporal-space-84001-swap0.jsonl.gz",
+    "sha256": "dba16ddbc49809a5f8ad39aeef0ce25bbab9b2ef3bd0ed1db4a0643930deca3f",
+    "result": {
+      "seed": 84001,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": -1,
+      "turns": 325,
+      "causes": [
+        "snake-self-collision",
+        ""
+      ],
+      "turn_limit": false,
+      "nodes": [
+        637681,
+        638710
+      ],
+      "max_move_ms": [
+        16.441,
+        17.926
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 4.02144925
+    }
+  },
+  {
+    "file": "temporal-space-84008-swap0.jsonl.gz",
+    "sha256": "ba9aea450f686395ddcdfe5ddc0efe6efa88222f8dc31cd3766b6c0373b60414",
+    "result": {
+      "seed": 84008,
+      "swap": false,
+      "players": [
+        "finalist",
+        "temporal-space"
+      ],
+      "outcome": 0,
+      "turns": 500,
+      "causes": [
+        "",
+        ""
+      ],
+      "turn_limit": true,
+      "nodes": [
+        1000000,
+        1000000
+      ],
+      "max_move_ms": [
+        7.326,
+        7.239
+      ],
+      "over_500ms": [
+        0,
+        0
+      ],
+      "seconds": 5.238247584
+    }
+  }
+]

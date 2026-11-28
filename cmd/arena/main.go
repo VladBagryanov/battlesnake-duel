@@ -76,9 +76,11 @@ func main() {
 		if err != nil {
 			log.Fatal(err)
 		}
-		if json.Unmarshal(b, &cfg.Weights) != nil || !cfg.Weights.Valid() {
+		var weights bot.Weights
+		if json.Unmarshal(b, &weights) != nil || !weights.Valid() {
 			log.Fatal("invalid weights")
 		}
+		cfg.Weights = weights
 	}
 	if *mode == "tune" {
 		if *nodes == 0 || *series > 0 {

@@ -1,0 +1,37 @@
+{
+  "name": "c04",
+  "weights": {
+    "space": 2,
+    "territory": 3,
+    "length": 54,
+    "food": 12,
+    "mobility": 12,
+    "trap": 90,
+    "temporal": true
+  },
+  "stage": "validation",
+  "score": 0.9166666666666666,
+  "opponents": {
+    "published-v2": {
+      "wins": 14,
+      "draws": 0,
+      "losses": 2,
+      "games": 16,
+      "score": 0.875
+    },
+    "balanced-v2": {
+      "wins": 15,
+      "draws": 0,
+      "losses": 1,
+      "games": 16,
+      "score": 0.9375
+    },
+    "space-v2": {
+      "wins": 15,
+      "draws": 0,
+      "losses": 1,
+      "games": 16,
+      "score": 0.9375
+    }
+  }
+}

@@ -5,6 +5,7 @@ import (
 	"battlesnake-duel/internal/server"
 	"encoding/json"
 	"log"
+	"net"
 	"net/http"
 	"os"
 	"runtime"
@@ -20,9 +21,11 @@ func main() {
 		if err != nil {
 			log.Fatal(err)
 		}
-		if err = json.Unmarshal(data, &cfg.Weights); err != nil || !cfg.Weights.Valid() {
+		var weights bot.Weights
+		if err = json.Unmarshal(data, &weights); err != nil || !weights.Valid() {
 			log.Fatal("invalid weights file")
 		}
+		cfg.Weights = weights
 	}
 	policy := os.Getenv("POLICY")
 	var searchBudget time.Duration
@@ -46,7 +49,8 @@ func main() {
 	if port == "" {
 		port = "8080"
 	}
-	srv := http.Server{Addr: ":" + port, Handler: server.Handler(server.Options{Config: cfg, Policy: policy, Logger: logger, SearchBudget: searchBudget}), ReadHeaderTimeout: 2 * time.Second, ReadTimeout: 2 * time.Second, WriteTimeout: 2 * time.Second, IdleTimeout: 30 * time.Second, MaxHeaderBytes: 16 << 10}
-	log.Printf("Battlesnake listening on :%s, policy=%s, GOMAXPROCS=1", port, policy)
+	address := net.JoinHostPort(os.Getenv("HOST"), port)
+	srv := http.Server{Addr: address, Handler: server.Handler(server.Options{Config: cfg, Policy: policy, Logger: logger, SearchBudget: searchBudget}), ReadHeaderTimeout: 2 * time.Second, ReadTimeout: 2 * time.Second, WriteTimeout: 2 * time.Second, IdleTimeout: 30 * time.Second, MaxHeaderBytes: 16 << 10}
+	log.Printf("Battlesnake listening on %s, policy=%s, GOMAXPROCS=1", address, policy)
 	log.Fatal(srv.ListenAndServe())
 }

@@ -1,0 +1,123 @@
+{
+  "candidate": {
+    "name": "c04",
+    "weights": {
+      "space": 2,
+      "territory": 3,
+      "length": 54,
+      "food": 12,
+      "mobility": 12,
+      "trap": 90,
+      "temporal": true
+    },
+    "stage": "validation",
+    "score": 0.9166666666666666,
+    "opponents": {
+      "published-v2": {
+        "wins": 14,
+        "draws": 0,
+        "losses": 2,
+        "games": 16,
+        "score": 0.875
+      },
+      "balanced-v2": {
+        "wins": 15,
+        "draws": 0,
+        "losses": 1,
+        "games": 16,
+        "score": 0.9375
+      },
+      "space-v2": {
+        "wins": 15,
+        "draws": 0,
+        "losses": 1,
+        "games": 16,
+        "score": 0.9375
+      }
+    }
+  },
+  "nodes": 2000,
+  "workers": 2,
+  "seeds": [
+    84001,
+    84002,
+    84003,
+    84004,
+    84005,
+    84006,
+    84007,
+    84008,
+    84009,
+    84010,
+    84011,
+    84012,
+    84013,
+    84014,
+    84015,
+    84016,
+    84017,
+    84018,
+    84019,
+    84020,
+    84021,
+    84022,
+    84023,
+    84024,
+    84025,
+    84026,
+    84027,
+    84028,
+    84029,
+    84030,
+    84031,
+    84032
+  ],
+  "opponents": [
+    {
+      "name": "published-v2",
+      "weights": {
+        "space": 2,
+        "territory": 3,
+        "length": 18,
+        "food": 5,
+        "mobility": 12,
+        "trap": 90
+      }
+    },
+    {
+      "name": "balanced-v2",
+      "weights": {
+        "space": 2,
+        "territory": 6,
+        "length": 36,
+        "food": 8,
+        "mobility": 12,
+        "trap": 90
+      }
+    },
+    {
+      "name": "space-v2",
+      "weights": {
+        "space": 8,
+        "territory": 3,
+        "length": 18,
+        "food": 5,
+        "mobility": 12,
+        "trap": 150
+      }
+    },
+    {
+      "name": "temporal-space",
+      "weights": {
+        "space": 8,
+        "territory": 3,
+        "length": 18,
+        "food": 5,
+        "mobility": 12,
+        "trap": 150,
+        "temporal": true
+      }
+    }
+  ],
+  "promotion_gate": "Score vs published-v2 >= .60 and paired bootstrap lower bound > .50; score vs each of balanced-v2 and space-v2 >= .50. Temporal-space is an additional held-out style challenge, reported separately. No tuning or selection using these results. Timing verification remains separate."
+}

@@ -1,0 +1,8 @@
+?   	battlesnake-duel/cmd/analyze	[no test files]
+?   	battlesnake-duel/cmd/arena	[no test files]
+ok  	battlesnake-duel/cmd/league	1.026s
+?   	battlesnake-duel/cmd/snake	[no test files]
+ok  	battlesnake-duel/internal/bot	0.780s
+ok  	battlesnake-duel/internal/game	1.121s
+ok  	battlesnake-duel/internal/match	2.044s
+ok  	battlesnake-duel/internal/server	1.540s
