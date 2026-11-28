@@ -1,0 +1,437 @@
+[
+  {
+    "turn": 380,
+    "move": "right",
+    "stats": {
+      "nodes": 99945,
+      "depth": 16,
+      "score": -8,
+      "duration_ms": 199.989,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        16,
+        15
+      ],
+      "Territory": [
+        12,
+        5
+      ],
+      "FoodDistance": [
+        4,
+        3
+      ],
+      "Mobility": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "turn": 380,
+    "move": "right",
+    "stats": {
+      "nodes": 100185,
+      "depth": 16,
+      "score": -8,
+      "duration_ms": 200.001,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        16,
+        15
+      ],
+      "Territory": [
+        12,
+        5
+      ],
+      "FoodDistance": [
+        4,
+        3
+      ],
+      "Mobility": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "turn": 380,
+    "move": "right",
+    "stats": {
+      "nodes": 100329,
+      "depth": 16,
+      "score": -8,
+      "duration_ms": 200.014,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        16,
+        15
+      ],
+      "Territory": [
+        12,
+        5
+      ],
+      "FoodDistance": [
+        4,
+        3
+      ],
+      "Mobility": [
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "turn": 390,
+    "move": "left",
+    "stats": {
+      "nodes": 71138,
+      "depth": 9,
+      "score": -142,
+      "duration_ms": 200.002,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        42,
+        6
+      ],
+      "Territory": [
+        42,
+        6
+      ],
+      "FoodDistance": [
+        2,
+        999
+      ],
+      "Mobility": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "turn": 390,
+    "move": "left",
+    "stats": {
+      "nodes": 64216,
+      "depth": 9,
+      "score": -142,
+      "duration_ms": 200.001,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        42,
+        6
+      ],
+      "Territory": [
+        42,
+        6
+      ],
+      "FoodDistance": [
+        2,
+        999
+      ],
+      "Mobility": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "turn": 390,
+    "move": "left",
+    "stats": {
+      "nodes": 77734,
+      "depth": 9,
+      "score": -142,
+      "duration_ms": 200.002,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        42,
+        6
+      ],
+      "Territory": [
+        42,
+        6
+      ],
+      "FoodDistance": [
+        2,
+        999
+      ],
+      "Mobility": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "turn": 393,
+    "move": "left",
+    "stats": {
+      "nodes": 81054,
+      "depth": 8,
+      "score": -100,
+      "duration_ms": 200,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        49,
+        9
+      ],
+      "FoodDistance": [
+        3,
+        7
+      ],
+      "Mobility": [
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "turn": 393,
+    "move": "left",
+    "stats": {
+      "nodes": 80907,
+      "depth": 8,
+      "score": -100,
+      "duration_ms": 200.001,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        49,
+        9
+      ],
+      "FoodDistance": [
+        3,
+        7
+      ],
+      "Mobility": [
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "turn": 393,
+    "move": "left",
+    "stats": {
+      "nodes": 97201,
+      "depth": 8,
+      "score": -100,
+      "duration_ms": 199.999,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        49,
+        9
+      ],
+      "FoodDistance": [
+        3,
+        7
+      ],
+      "Mobility": [
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "turn": 396,
+    "move": "up",
+    "stats": {
+      "nodes": 111411,
+      "depth": 8,
+      "score": -347,
+      "duration_ms": 200.002,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        26,
+        32
+      ],
+      "FoodDistance": [
+        2,
+        4
+      ],
+      "Mobility": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "turn": 396,
+    "move": "up",
+    "stats": {
+      "nodes": 111725,
+      "depth": 8,
+      "score": -347,
+      "duration_ms": 199.998,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        26,
+        32
+      ],
+      "FoodDistance": [
+        2,
+        4
+      ],
+      "Mobility": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "turn": 396,
+    "move": "up",
+    "stats": {
+      "nodes": 111388,
+      "depth": 8,
+      "score": -347,
+      "duration_ms": 200,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        26,
+        32
+      ],
+      "FoodDistance": [
+        2,
+        4
+      ],
+      "Mobility": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "turn": 400,
+    "move": "down",
+    "stats": {
+      "nodes": 203512,
+      "depth": 13,
+      "score": -1029,
+      "duration_ms": 199.998,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        31,
+        17
+      ],
+      "Territory": [
+        15,
+        17
+      ],
+      "FoodDistance": [
+        3,
+        1
+      ],
+      "Mobility": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "turn": 400,
+    "move": "down",
+    "stats": {
+      "nodes": 199557,
+      "depth": 13,
+      "score": -1029,
+      "duration_ms": 199.999,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        31,
+        17
+      ],
+      "Territory": [
+        15,
+        17
+      ],
+      "FoodDistance": [
+        3,
+        1
+      ],
+      "Mobility": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "turn": 400,
+    "move": "down",
+    "stats": {
+      "nodes": 202487,
+      "depth": 13,
+      "score": -1029,
+      "duration_ms": 199.998,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        31,
+        17
+      ],
+      "Territory": [
+        15,
+        17
+      ],
+      "FoodDistance": [
+        3,
+        1
+      ],
+      "Mobility": [
+        2,
+        2
+      ]
+    }
+  }
+]

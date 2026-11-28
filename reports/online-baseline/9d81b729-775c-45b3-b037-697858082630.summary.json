@@ -1,0 +1,43 @@
+{
+  "id": "9d81b729-775c-45b3-b037-697858082630",
+  "url": "https://arena.battlesnake.com/games/9d81b729-775c-45b3-b037-697858082630",
+  "status": "complete",
+  "turn": 61,
+  "snakes": [
+    {
+      "ID": "2f33ff27-844a-472e-a640-ea7053eb80b5",
+      "Name": "Bagryanov Duel Test",
+      "Health": 49,
+      "Death": null,
+      "Latency": "80",
+      "Error": "",
+      "moves": 61,
+      "errors": 1,
+      "over_500ms": 1,
+      "p95_ms": 441.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    },
+    {
+      "ID": "735900e3-f2af-4ef7-92a1-ab2682cd01b8",
+      "Name": "novice",
+      "Health": 99,
+      "Death": {
+        "Cause": "wall-collision",
+        "EliminatedBy": "",
+        "Turn": 61
+      },
+      "Latency": "27",
+      "Error": "",
+      "moves": 61,
+      "errors": 0,
+      "over_500ms": 0,
+      "p95_ms": 83.0,
+      "max_ms": 96.0,
+      "error_examples": []
+    }
+  ],
+  "winner": "Bagryanov Duel Test"
+}

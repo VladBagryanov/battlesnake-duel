@@ -93,21 +93,25 @@ func (s *State) Next(c int16, m Move) int16 {
 	if c < 0 {
 		return -1
 	}
-	x, y := int(c)%s.Width, int(c)/s.Width
 	switch m {
 	case Up:
-		y++
+		if int(c)+s.Width < s.Width*s.Height {
+			return c + int16(s.Width)
+		}
 	case Down:
-		y--
+		if int(c) >= s.Width {
+			return c - int16(s.Width)
+		}
 	case Left:
-		x--
+		if int(c)%s.Width != 0 {
+			return c - 1
+		}
 	case Right:
-		x++
+		if int(c)%s.Width != s.Width-1 {
+			return c + 1
+		}
 	}
-	if x < 0 || y < 0 || x >= s.Width || y >= s.Height {
-		return -1
-	}
-	return int16(y*s.Width + x)
+	return -1
 }
 func FromRequest(r Request) (State, error) {
 	s := State{Width: r.Board.Width, Height: r.Board.Height, HazardDamage: r.Game.Ruleset.Settings.HazardDamage}
@@ -266,7 +270,8 @@ func (s *State) Hash() uint64 {
 	mix := func(x uint64) { h ^= x; h *= 1099511628211 }
 	mix(uint64(s.Width))
 	mix(uint64(s.Height))
-	for _, sn := range s.Snakes {
+	for i := range s.Snakes {
+		sn := &s.Snakes[i]
 		if !sn.Alive {
 			mix(0)
 			continue

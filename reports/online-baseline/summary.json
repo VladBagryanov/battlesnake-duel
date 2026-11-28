@@ -1,0 +1,183 @@
+{
+  "protocol": {
+    "date_moscow": "2026-11-28",
+    "our_snake_id": "95ccbf7d-25ff-4279-82da-441d580403a4",
+    "base_commit": "85f203dcb6b9edb3c7d342baa53994c5cd78834c",
+    "diff_sha256": "956d2c57a9a645a8dbca7c123207c21e610b84717fa3c004174a021054eaaf1f",
+    "online_binary_sha256": "61d8b26728ecac9fa62fac827eee76dbddcc30543ebe1357075cc4d268e166cd",
+    "search_budget_ms": 200,
+    "local_default_budget_ms": 350,
+    "gomaxprocs": 1,
+    "engine_region": "Europe (Netherlands)",
+    "mode": "standard",
+    "size": [
+      11,
+      11
+    ],
+    "timeout_ms": 500,
+    "opponents": {
+      "novice": "25fb8ade-c6db-40e5-ba50-6827fac1549c",
+      "apprentice": "99768fce-10ea-4529-bb33-09e59f936a32",
+      "journeyman": "d53a9228-e6da-4b17-b362-a5c27f7b95ef"
+    },
+    "pilot_350ms": [
+      "9d81b729-775c-45b3-b037-697858082630"
+    ],
+    "test_design": "Sequential custom games; Arena controls random starts/food; fixed seeds unavailable in UI. Target 11 games per public reference. Expert is private and excluded. Frozen weights/default algorithm. Only online time cap lowered after pilot timeout.",
+    "replica_snake_ids": {
+      "apprentice": "95ccbf7d-25ff-4279-82da-441d580403a4",
+      "novice": "e9e1abee-6610-41d6-b1f4-e12cd7e0c28d",
+      "journeyman": "53431474-3227-4148-8fdf-4e1cff00c58c"
+    },
+    "execution": "First two completed 200 ms games sequential. Subsequently up to three independent server processes, each GOMAXPROCS=1, same binary/weights, one active game per process, 8 host CPU cores. No macOS CPU affinity."
+  },
+  "pilot": [
+    {
+      "id": "9d81b729-775c-45b3-b037-697858082630",
+      "url": "https://arena.battlesnake.com/games/9d81b729-775c-45b3-b037-697858082630",
+      "opponent": "novice",
+      "result": "wins",
+      "turns": 61,
+      "our_errors": 1,
+      "opponent_errors": 0,
+      "our_death": null,
+      "opponent_death": {
+        "Cause": "wall-collision",
+        "EliminatedBy": "",
+        "Turn": 61
+      },
+      "our_terminal_error": "",
+      "opponent_terminal_error": ""
+    }
+  ],
+  "opponents": {
+    "journeyman": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "clean": {
+        "wins": 0,
+        "losses": 1,
+        "draws": 0
+      },
+      "our_errors": 1,
+      "opponent_errors": 1,
+      "games": [
+        {
+          "id": "668a4c10-e671-4fb8-a198-41ca8829d78c",
+          "url": "https://arena.battlesnake.com/games/668a4c10-e671-4fb8-a198-41ca8829d78c",
+          "opponent": "journeyman",
+          "result": "losses",
+          "turns": 330,
+          "our_errors": 0,
+          "opponent_errors": 0,
+          "our_death": {
+            "Cause": "self-collision",
+            "EliminatedBy": "04eaa8a2-25b9-4b2a-92d4-86c8ca464c86",
+            "Turn": 330
+          },
+          "opponent_death": null,
+          "our_terminal_error": "",
+          "opponent_terminal_error": ""
+        },
+        {
+          "id": "b28a67ea-93cb-4534-864b-49030f2cb1b3",
+          "url": "https://arena.battlesnake.com/games/b28a67ea-93cb-4534-864b-49030f2cb1b3",
+          "opponent": "journeyman",
+          "result": "wins",
+          "turns": 273,
+          "our_errors": 1,
+          "opponent_errors": 1,
+          "our_death": null,
+          "opponent_death": {
+            "Cause": "wall-collision",
+            "EliminatedBy": "",
+            "Turn": 273
+          },
+          "our_terminal_error": "",
+          "opponent_terminal_error": "A response was not received before the timeout"
+        }
+      ]
+    },
+    "apprentice": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "clean": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0
+      },
+      "our_errors": 1,
+      "opponent_errors": 4,
+      "games": [
+        {
+          "id": "7d428c2c-0ebc-4088-a1af-f872271d4a92",
+          "url": "https://arena.battlesnake.com/games/7d428c2c-0ebc-4088-a1af-f872271d4a92",
+          "opponent": "apprentice",
+          "result": "losses",
+          "turns": 411,
+          "our_errors": 1,
+          "opponent_errors": 3,
+          "our_death": {
+            "Cause": "wall-collision",
+            "EliminatedBy": "",
+            "Turn": 411
+          },
+          "opponent_death": null,
+          "our_terminal_error": "A response was not received before the timeout",
+          "opponent_terminal_error": "A response was not received before the timeout"
+        },
+        {
+          "id": "d290be35-0b47-4e51-b198-329aa51de622",
+          "url": "https://arena.battlesnake.com/games/d290be35-0b47-4e51-b198-329aa51de622",
+          "opponent": "apprentice",
+          "result": "losses",
+          "turns": 415,
+          "our_errors": 0,
+          "opponent_errors": 1,
+          "our_death": {
+            "Cause": "self-collision",
+            "EliminatedBy": "8857d841-c79a-40a6-b016-d718f136885c",
+            "Turn": 415
+          },
+          "opponent_death": null,
+          "our_terminal_error": "",
+          "opponent_terminal_error": ""
+        }
+      ]
+    },
+    "novice": {
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "clean": {
+        "wins": 1,
+        "losses": 0,
+        "draws": 0
+      },
+      "our_errors": 0,
+      "opponent_errors": 0,
+      "games": [
+        {
+          "id": "8cea1246-1e84-46e0-a300-f007ca53e912",
+          "url": "https://arena.battlesnake.com/games/8cea1246-1e84-46e0-a300-f007ca53e912",
+          "opponent": "novice",
+          "result": "wins",
+          "turns": 98,
+          "our_errors": 0,
+          "opponent_errors": 0,
+          "our_death": null,
+          "opponent_death": {
+            "Cause": "snake-collision",
+            "EliminatedBy": "46f7acaa-4592-45e7-9074-1426ba8c25aa",
+            "Turn": 98
+          },
+          "our_terminal_error": "",
+          "opponent_terminal_error": ""
+        }
+      ]
+    }
+  },
+  "clean_definition": "Neither participant has any move request error in the full replay."
+}

@@ -28,23 +28,27 @@ type entry struct {
 	Move  game.Move
 	Bound uint8
 }
+type moveOrder struct {
+	Own   game.Move
+	Reply [4]game.Move
+}
 type search struct {
 	cfg   Config
 	stats Stats
 	cache map[key]entry
-	best  map[uint64]game.Move
+	best  map[uint64]moveOrder
 }
 
-func DefaultConfig() Config { return Config{Weights: DefaultWeights(), MaxDepth: 12} }
+func DefaultConfig() Config { return Config{Weights: DefaultWeights(), MaxDepth: 64} }
 func Choose(s game.State, cfg Config) (game.Move, Stats) {
 	started := time.Now()
 	if cfg.Now == nil {
 		cfg.Now = time.Now
 	}
 	if cfg.MaxDepth <= 0 {
-		cfg.MaxDepth = 12
+		cfg.MaxDepth = 64
 	}
-	x := search{cfg: cfg, cache: make(map[key]entry), best: make(map[uint64]game.Move)}
+	x := search{cfg: cfg, cache: make(map[key]entry), best: make(map[uint64]moveOrder)}
 	move := Fallback(s, cfg.Weights)
 	bestScore := 0.0
 	// Solo is useful for smoke tests; do not treat the missing opponent as a win.
@@ -129,19 +133,23 @@ func (x *search) solve(s game.State, depth int, alpha, beta float64) (float64, g
 			return e.Score, e.Move, true
 		}
 	}
-	own := order(&s, 0, x.best[h])
-	opp := order(&s, 1, game.Up)
+	ordering := x.best[h]
+	own := order(&s, 0, ordering.Own)
 	value := -Win * 2
 	chosen := own[0]
 	for _, m := range own {
 		worst := Win * 2
+		opp := order(&s, 1, ordering.Reply[m])
 		for _, n := range opp {
 			next := s.Step([2]game.Move{m, n})
 			v, _, ok := x.solve(next, depth-1, alpha, min(beta, worst))
 			if !ok {
 				return 0, chosen, false
 			}
-			worst = min(worst, v)
+			if v < worst {
+				worst = v
+				ordering.Reply[m] = n
+			}
 			if worst <= alpha {
 				break
 			}
@@ -163,7 +171,8 @@ func (x *search) solve(s game.State, depth int, alpha, beta float64) (float64, g
 	}
 	if len(x.cache) < 50000 {
 		x.cache[k] = entry{value, chosen, bound}
-		x.best[h] = chosen
+		ordering.Own = chosen
+		x.best[h] = ordering
 	}
 	return value, chosen, true
 }

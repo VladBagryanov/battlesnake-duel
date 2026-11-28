@@ -1,0 +1,122 @@
+[
+  {
+    "turn": 380,
+    "move": "up",
+    "stats": {
+      "nodes": 5453,
+      "depth": 12,
+      "score": 2723,
+      "duration_ms": 5.558,
+      "interrupted": false
+    },
+    "features": {
+      "Space": [
+        16,
+        15
+      ],
+      "Territory": [
+        12,
+        5
+      ],
+      "FoodDistance": [
+        4,
+        3
+      ],
+      "Mobility": [
+        2,
+        1
+      ]
+    },
+    "binary": "bin/analyze-baseline"
+  },
+  {
+    "turn": 380,
+    "move": "right",
+    "stats": {
+      "nodes": 100000,
+      "depth": 16,
+      "score": -8,
+      "duration_ms": 173.181,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        16,
+        15
+      ],
+      "Territory": [
+        12,
+        5
+      ],
+      "FoodDistance": [
+        4,
+        3
+      ],
+      "Mobility": [
+        2,
+        1
+      ]
+    },
+    "binary": "bin/analyze"
+  },
+  {
+    "turn": 393,
+    "move": "left",
+    "stats": {
+      "nodes": 100000,
+      "depth": 8,
+      "score": -100,
+      "duration_ms": 249.869,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        49,
+        9
+      ],
+      "FoodDistance": [
+        3,
+        7
+      ],
+      "Mobility": [
+        3,
+        1
+      ]
+    },
+    "binary": "bin/analyze-baseline"
+  },
+  {
+    "turn": 393,
+    "move": "up",
+    "stats": {
+      "nodes": 100000,
+      "depth": 10,
+      "score": -204,
+      "duration_ms": 166.403,
+      "interrupted": true
+    },
+    "features": {
+      "Space": [
+        57,
+        57
+      ],
+      "Territory": [
+        49,
+        9
+      ],
+      "FoodDistance": [
+        3,
+        7
+      ],
+      "Mobility": [
+        3,
+        1
+      ]
+    },
+    "binary": "bin/analyze"
+  }
+]

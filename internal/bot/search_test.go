@@ -2,9 +2,45 @@ package bot
 
 import (
 	"battlesnake-duel/internal/game"
+	"encoding/json"
+	"os"
 	"testing"
 	"time"
 )
+
+// These are public Arena positions used for development, not held-out games.
+// A fixed node budget makes this regression independent of CPU speed.
+func TestLateGameSearchRegression(t *testing.T) {
+	for _, tc := range []struct {
+		file  string
+		move  game.Move
+		depth int
+	}{
+		{"testdata/apprentice-380.json", game.Right, 13},
+		{"testdata/apprentice-393.json", game.Up, 9},
+	} {
+		t.Run(tc.file, func(t *testing.T) {
+			data, err := os.ReadFile(tc.file)
+			if err != nil {
+				t.Fatal(err)
+			}
+			var req game.Request
+			if err = json.Unmarshal(data, &req); err != nil {
+				t.Fatal(err)
+			}
+			s, err := game.FromRequest(req)
+			if err != nil {
+				t.Fatal(err)
+			}
+			cfg := DefaultConfig()
+			cfg.MaxNodes = 100000
+			move, stats := Choose(s, cfg)
+			if move != tc.move || stats.Depth < tc.depth {
+				t.Fatalf("move %v, depth %d; want %v, at least %d", move, stats.Depth, tc.move, tc.depth)
+			}
+		})
+	}
+}
 
 func fixture() game.State {
 	s := game.State{Width: 7, Height: 7}
@@ -101,13 +137,25 @@ func TestTerminalPriority(t *testing.T) {
 }
 
 func TestSearchAcrossPositions(t *testing.T) {
- s:=fixture()
- for i:=0;i<20;i++ {
-  s.Snakes[0].Health=20+i*3;s.Snakes[1].Health=80-i*2
-  s.Food=game.Bits{};s.Food.Set(int16(14+i))
-  cfg:=DefaultConfig();cfg.MaxDepth=3
-  m,stats:=Choose(s,cfg);want:=brute(s,3,cfg.Weights)
-  if stats.Score!=want {t.Fatalf("case %d got %v want %v",i,stats.Score,want)}
-  value:=Win*2;for _,n:=range game.Moves{value=min(value,brute(s.Step([2]game.Move{m,n}),2,cfg.Weights))};if value!=want{t.Fatalf("case %d wrong move",i)}
- }
+	s := fixture()
+	for i := 0; i < 20; i++ {
+		s.Snakes[0].Health = 20 + i*3
+		s.Snakes[1].Health = 80 - i*2
+		s.Food = game.Bits{}
+		s.Food.Set(int16(14 + i))
+		cfg := DefaultConfig()
+		cfg.MaxDepth = 3
+		m, stats := Choose(s, cfg)
+		want := brute(s, 3, cfg.Weights)
+		if stats.Score != want {
+			t.Fatalf("case %d got %v want %v", i, stats.Score, want)
+		}
+		value := Win * 2
+		for _, n := range game.Moves {
+			value = min(value, brute(s.Step([2]game.Move{m, n}), 2, cfg.Weights))
+		}
+		if value != want {
+			t.Fatalf("case %d wrong move", i)
+		}
+	}
 }

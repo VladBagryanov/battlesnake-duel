@@ -16,6 +16,7 @@ p = argparse.ArgumentParser()
 p.add_argument('--requests', required=True)
 p.add_argument('--binary', default='bin/snake')
 p.add_argument('--weights')
+p.add_argument('--search-budget-ms', type=int, default=350)
 p.add_argument('--count', type=int, default=200)
 p.add_argument('--pin-cpu', action='store_true')
 p.add_argument('--out', default='reports/latency.json')
@@ -28,7 +29,10 @@ if not requests or a.count < 1:
 with socket.socket() as s:
     s.bind(('127.0.0.1', 0))
     port = s.getsockname()[1]
-env = {**os.environ, 'PORT': str(port), 'GOMAXPROCS': '1', 'POLICY': 'search'}
+if not 1 <= a.search_budget_ms <= 350:
+    raise SystemExit('--search-budget-ms must be between 1 and 350')
+env = {**os.environ, 'PORT': str(port), 'GOMAXPROCS': '1', 'POLICY': 'search',
+       'SEARCH_BUDGET_MS': str(a.search_budget_ms)}
 env.pop('WEIGHTS_FILE', None)
 if a.weights:
     env['WEIGHTS_FILE'] = str(Path(a.weights).resolve())
@@ -74,6 +78,7 @@ try:
     ordered = sorted(timings)
     pct = lambda q: ordered[max(0, math.ceil(q * len(ordered)) - 1)]
     report = {'platform': platform.platform(), 'cpu_affinity': affinity, 'gomaxprocs': 1,
+              'search_budget_ms': a.search_budget_ms,
               'binary_sha256': hashlib.sha256(Path(a.binary).read_bytes()).hexdigest(),
               'requests_sha256': hashlib.sha256(Path(a.requests).read_bytes()).hexdigest(),
               'count': a.count, 'p50_ms': pct(.50), 'p95_ms': pct(.95), 'p99_ms': pct(.99),

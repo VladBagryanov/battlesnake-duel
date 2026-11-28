@@ -1,0 +1,45 @@
+{
+  "id": "7d428c2c-0ebc-4088-a1af-f872271d4a92",
+  "url": "https://arena.battlesnake.com/games/7d428c2c-0ebc-4088-a1af-f872271d4a92",
+  "status": "complete",
+  "turn": 411,
+  "snakes": [
+    {
+      "ID": "5d349700-9b54-4d21-8f7d-5f3578143bd8",
+      "Name": "Bagryanov Duel Test",
+      "Health": 98,
+      "Death": {
+        "Cause": "wall-collision",
+        "EliminatedBy": "",
+        "Turn": 411
+      },
+      "Latency": "500",
+      "Error": "A response was not received before the timeout",
+      "moves": 411,
+      "errors": 1,
+      "over_500ms": 1,
+      "p95_ms": 335.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    },
+    {
+      "ID": "fd8c3910-dc57-4c3b-85d1-6904d4e9d442",
+      "Name": "apprentice",
+      "Health": 92,
+      "Death": null,
+      "Latency": "500",
+      "Error": "A response was not received before the timeout",
+      "moves": 411,
+      "errors": 3,
+      "over_500ms": 3,
+      "p95_ms": 104.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    }
+  ],
+  "winner": "apprentice"
+}

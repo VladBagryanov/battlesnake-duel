@@ -10,7 +10,19 @@ import (
 	"net/http/httptest"
 	"strings"
 	"testing"
+	"time"
 )
+
+func TestMoveBudget(t *testing.T) {
+	for _, c := range []struct{ timeout, cap, want int }{
+		{500, 0, 350}, {500, 200, 200}, {100, 200, 70}, {500, 1000, 350}, {2000, 0, 350},
+	} {
+		got := moveBudget(c.timeout, time.Duration(c.cap)*time.Millisecond)
+		if got != time.Duration(c.want)*time.Millisecond {
+			t.Fatalf("%+v: got %v", c, got)
+		}
+	}
+}
 
 func TestProtocol(t *testing.T) {
 	cfg := bot.DefaultConfig()

@@ -1,0 +1,41 @@
+{
+  "id": "668a4c10-e671-4fb8-a198-41ca8829d78c",
+  "url": "https://arena.battlesnake.com/games/668a4c10-e671-4fb8-a198-41ca8829d78c",
+  "status": "complete",
+  "turn": 330,
+  "snakes": [
+    {
+      "ID": "04eaa8a2-25b9-4b2a-92d4-86c8ca464c86",
+      "Name": "Bagryanov Duel Test J",
+      "Health": 94,
+      "Death": {
+        "Cause": "self-collision",
+        "EliminatedBy": "04eaa8a2-25b9-4b2a-92d4-86c8ca464c86",
+        "Turn": 330
+      },
+      "Latency": "74",
+      "Error": "",
+      "moves": 330,
+      "errors": 0,
+      "over_500ms": 0,
+      "p95_ms": 348.0,
+      "max_ms": 460.0,
+      "error_examples": []
+    },
+    {
+      "ID": "535cf7aa-8cd6-461b-a246-f1552f66077f",
+      "Name": "journeyman",
+      "Health": 93,
+      "Death": null,
+      "Latency": "29",
+      "Error": "",
+      "moves": 330,
+      "errors": 0,
+      "over_500ms": 0,
+      "p95_ms": 199.0,
+      "max_ms": 327.0,
+      "error_examples": []
+    }
+  ],
+  "winner": "journeyman"
+}

@@ -38,7 +38,8 @@ type Features struct {
 func FeaturesOf(s *game.State) Features {
 	f := Features{FoodDistance: [2]int{999, 999}}
 	var blocked [game.MaxCells]bool
-	for _, sn := range s.Snakes {
+	for i := range s.Snakes {
+		sn := &s.Snakes[i]
 		if !sn.Alive {
 			continue
 		}
@@ -50,7 +51,7 @@ func FeaturesOf(s *game.State) Features {
 	}
 	var dist [2][game.MaxCells]int16
 	for i := 0; i < 2; i++ {
-		for j := range dist[i] {
+		for j := 0; j < s.Width*s.Height; j++ {
 			dist[i][j] = -1
 		}
 		if !s.Snakes[i].Alive {
@@ -113,7 +114,8 @@ func Evaluate(s *game.State, w Weights) float64 {
 	}
 	f := FeaturesOf(s)
 	var score [2]float64
-	for i, sn := range s.Snakes {
+	for i := range s.Snakes {
+		sn := &s.Snakes[i]
 		// Space is heuristic, not proof of a traversable path. Tail movement and
 		// bottlenecks are resolved by search; large inaccessible pockets are penalized.
 		deficit := max(0, sn.Length-f.Space[i])

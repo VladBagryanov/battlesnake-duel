@@ -1,0 +1,43 @@
+{
+  "id": "d290be35-0b47-4e51-b198-329aa51de622",
+  "url": "https://arena.battlesnake.com/games/d290be35-0b47-4e51-b198-329aa51de622",
+  "status": "complete",
+  "turn": 415,
+  "snakes": [
+    {
+      "ID": "2a827266-74f2-46dd-b98b-e7c2057610c7",
+      "Name": "apprentice",
+      "Health": 90,
+      "Death": null,
+      "Latency": "28",
+      "Error": "",
+      "moves": 415,
+      "errors": 1,
+      "over_500ms": 1,
+      "p95_ms": 120.0,
+      "max_ms": 500.0,
+      "error_examples": [
+        "A response was not received before the timeout"
+      ]
+    },
+    {
+      "ID": "8857d841-c79a-40a6-b016-d718f136885c",
+      "Name": "Bagryanov Duel Test",
+      "Health": 99,
+      "Death": {
+        "Cause": "self-collision",
+        "EliminatedBy": "8857d841-c79a-40a6-b016-d718f136885c",
+        "Turn": 415
+      },
+      "Latency": "77",
+      "Error": "",
+      "moves": 415,
+      "errors": 0,
+      "over_500ms": 0,
+      "p95_ms": 358.0,
+      "max_ms": 390.0,
+      "error_examples": []
+    }
+  ],
+  "winner": "apprentice"
+}

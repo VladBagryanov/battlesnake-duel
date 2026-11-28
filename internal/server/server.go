@@ -15,6 +15,8 @@ type Options struct {
 	Config bot.Config
 	Policy string
 	Logger *log.Logger
+	// Optional lower cap for remote games where network latency consumes time.
+	SearchBudget time.Duration
 }
 
 func Handler(opts Options) http.Handler {
@@ -49,7 +51,7 @@ func Handler(opts Options) http.Handler {
 		if timeout <= 0 {
 			timeout = 500
 		}
-		budget := min(350*time.Millisecond, time.Duration(timeout)*time.Millisecond*7/10)
+		budget := moveBudget(timeout, opts.SearchBudget)
 		cfg.Deadline = started.Add(budget)
 		move := game.Up
 		var stats bot.Stats
@@ -66,6 +68,12 @@ func Handler(opts Options) http.Handler {
 		}
 	})
 	return mux
+}
+func moveBudget(timeout int, cap time.Duration) time.Duration {
+	if cap <= 0 || cap > 350*time.Millisecond {
+		cap = 350 * time.Millisecond
+	}
+	return min(cap, time.Duration(timeout)*time.Millisecond*7/10)
 }
 func writeJSON(w http.ResponseWriter, v any) {
 	w.Header().Set("Content-Type", "application/json")
